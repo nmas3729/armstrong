@@ -549,7 +549,7 @@ export const siteContent = {
         height: 1536,
       },
       {
-        image: "/images/team/WhatsApp Image 2026-12-02 at 10.24.09.jpeg",
+        image: "/images/dye-sublimation/WhatsApp Image 2026-12-02 at 10.24.09.jpeg",
         alt: "Armstrong SVT team and recent production work",
         caption: "Team and production 01",
         shape: "showcase-image-tall",
@@ -557,7 +557,7 @@ export const siteContent = {
         height: 1536,
       },
       {
-        image: "/images/team/WhatsApp Image 2026-12-02 at 10.25.53 (1).jpeg",
+        image: "/images/dye-sublimation/WhatsApp Image 2026-12-02 at 10.25.53 (1).jpeg",
         alt: "Armstrong SVT team with finished merchandise",
         caption: "Team and production 02",
         shape: "showcase-image-tall",
@@ -565,7 +565,7 @@ export const siteContent = {
         height: 1536,
       },
       {
-        image: "/images/team/WhatsApp Image 2026-12-02 at 10.25.53.jpeg",
+        image: "/images/dye-sublimation/WhatsApp Image 2026-12-02 at 10.25.53.jpeg",
         alt: "Armstrong SVT team and custom products",
         caption: "Team and production 03",
         shape: "showcase-image-tall",
