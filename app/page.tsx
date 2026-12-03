@@ -5,6 +5,18 @@ import OwnerMessage from "@/components/OwnerMessage";
 import ProductionPhotos from "@/components/ProductionPhotos";
 import { siteContent } from "@/content/site";
 
+function getVideoPoster(source: string) {
+  const cleanSource = source.split(/[?#]/, 1)[0] ?? source;
+  const relativePath = cleanSource.startsWith("/media-optimized/")
+    ? cleanSource.slice("/media-optimized/".length)
+    : cleanSource.replace(/^\/+/, "");
+  const posterPath = relativePath
+    .replace(/\.(mp4|mov|webm|mkv)\.optimized\.mp4$/i, ".jpg")
+    .replace(/\.(mp4|mov|webm|mkv)$/i, ".jpg");
+
+  return `/media-optimized/posters/${posterPath}`;
+}
+
 export default function Home() {
   return (
     <div className="site-shell" id="top">
@@ -93,7 +105,8 @@ export default function Home() {
                 className="production-video"
                 controls
                 playsInline
-                preload="metadata"
+                preload="none"
+                poster={getVideoPoster(siteContent.production.printing.source)}
                 aria-label={siteContent.production.printing.description}
               >
                 <source
@@ -234,6 +247,7 @@ export default function Home() {
                     width={image.width}
                     height={image.height}
                     sizes="(max-width: 700px) 92vw, 50vw"
+                    loading="lazy"
                   />
                 </div>
                 <figcaption className="showcase-caption">
@@ -268,7 +282,8 @@ export default function Home() {
                   className="video-player"
                   controls
                   playsInline
-                  preload="metadata"
+                  preload="none"
+                  poster={getVideoPoster(video.source)}
                   aria-label={video.label}
                 >
                   <source src={video.source} type="video/mp4" />

@@ -20,6 +20,12 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Media optimisation
+
+Run `npm run media:optimise` to scan supported image and video files, optimise new or changed files, update `media-manifest.json`, and report size savings and files above 50 MB or 100 MB. SHA-256 comparisons detect modified/replaced files, and unique content hashes identify renamed files. Use `npm run media:optimise -- --full` to force a full rescan and re-optimisation.
+
+The workflow preserves source media and writes generated WebP, H.264 MP4, and video poster files to the ignored `public/media-optimized/` folder. `npm run dev` and `npm run build` run it automatically. Application references are switched only to smaller generated files. The manifest is tracked; generated files are not. FFmpeg and ffprobe must be installed for video optimisation.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

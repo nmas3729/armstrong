@@ -1,0 +1,3063 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-03T19:38:07.957Z",
+  "files": [
+    {
+      "path": "app/favicon.ico",
+      "format": "ico",
+      "changeType": "unchanged",
+      "originalSize": 7562,
+      "optimizedSize": null,
+      "dimensions": null,
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "skipped-icon",
+      "optimizationReason": "ICO is retained for browser icon compatibility.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "d235b4dcdfce42bcbf3493de054e9d57bda96c402590266acd7068996c53bda5",
+      "frames": null
+    },
+    {
+      "path": "public/file.svg",
+      "format": "svg",
+      "changeType": "unchanged",
+      "originalSize": 391,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 16,
+        "height": 16
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "skipped-vector",
+      "optimizationReason": "SVG is already a scalable vector format.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "2b67812c325c199a02536cdbeea0c593a72f707d323b72ee3e08dbab06753bd4",
+      "frames": null
+    },
+    {
+      "path": "public/globe.svg",
+      "format": "svg",
+      "changeType": "unchanged",
+      "originalSize": 1035,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 16,
+        "height": 16
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "skipped-vector",
+      "optimizationReason": "SVG is already a scalable vector format.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "b614b9bf183925957661ac851498fe1d8029fd43a62fbfed86f9e2624a57e7cf",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags-after/after1.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 214281,
+      "optimizedSize": 159322,
+      "dimensions": {
+        "width": 1204,
+        "height": 1600
+      },
+      "optimizedDimensions": {
+        "width": 1204,
+        "height": 1600
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags-after/after1.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "852ff9368abcd48300d01767f6cea753fc92bbaa3c7f37958403e62dae6ee708",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags-after/after2.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 305271,
+      "optimizedSize": 269304,
+      "dimensions": {
+        "width": 1204,
+        "height": 1600
+      },
+      "optimizedDimensions": {
+        "width": 1204,
+        "height": 1600
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags-after/after2.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "424021e54349a729c0a67249a1a0bf2f1501402e994f0d13f46ea57798ac9543",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags-after/after3.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 296915,
+      "optimizedSize": 256860,
+      "dimensions": {
+        "width": 1204,
+        "height": 1600
+      },
+      "optimizedDimensions": {
+        "width": 1204,
+        "height": 1600
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags-after/after3.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "799352fa1f1d55fc7a18a64c631b01ff910d7f274b387c766f60599edd77b351",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags-after/after4.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 166780,
+      "optimizedSize": 130606,
+      "dimensions": {
+        "width": 899,
+        "height": 1599
+      },
+      "optimizedDimensions": {
+        "width": 899,
+        "height": 1599
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags-after/after4.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "26bfce4758f4b2f72a39dd59e5239a4a3099580c38eeebd75046de818724b431",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags-after/after6.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 227515,
+      "optimizedSize": 178338,
+      "dimensions": {
+        "width": 1600,
+        "height": 1204
+      },
+      "optimizedDimensions": {
+        "width": 1600,
+        "height": 1204
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags-after/after6.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "899a1059562f69c98a98dc3c8f690dbce2b715965657c9a25469ddc645b09896",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags-after/after7.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 122765,
+      "optimizedSize": 74470,
+      "dimensions": {
+        "width": 1204,
+        "height": 1600
+      },
+      "optimizedDimensions": {
+        "width": 1204,
+        "height": 1600
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags-after/after7.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "cec9787dc1488dfd7d5a1240dbec3e9c5571b8f484fa0f9e2e0a1dbb89266d92",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags-after/after8.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 191629,
+      "optimizedSize": 160148,
+      "dimensions": {
+        "width": 899,
+        "height": 1599
+      },
+      "optimizedDimensions": {
+        "width": 899,
+        "height": 1599
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags-after/after8.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "7e8119470bcae9bada2d7d0e5fa7154ed9f0c2fb5e4b0ec17306ce05dbdf77b5",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags-after/after9.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 148747,
+      "optimizedSize": 98308,
+      "dimensions": {
+        "width": 1204,
+        "height": 1600
+      },
+      "optimizedDimensions": {
+        "width": 1204,
+        "height": 1600
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags-after/after9.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "b19353c288b214df0ca01041741537f709802083a1d895c73ad90f0598db1063",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags-after/WhatsApp Image 2026-11-14 at 18.01.53 (1).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 218036,
+      "optimizedSize": 160186,
+      "dimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "optimizedDimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags-after/WhatsApp Image 2026-11-14 at 18.01.53 (1).jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "e09a92562d987bca26b39e494502710055121fe7ce4915e375b16c38508fef3f",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags-after/WhatsApp Image 2026-11-14 at 18.01.53.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 222643,
+      "optimizedSize": 164696,
+      "dimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "optimizedDimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags-after/WhatsApp Image 2026-11-14 at 18.01.53.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "62795f85143c049a4c40121f98a624310b5ae6cded4d3919188cbb6ad4e4acd1",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags-before/before1.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 142440,
+      "optimizedSize": 132856,
+      "dimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags-before/before1.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "9d0963ba21642311a45f4a7ad0b33c6c365a083699ac350c867eed373c271de8",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags-before/before2.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 225140,
+      "optimizedSize": 167012,
+      "dimensions": {
+        "width": 1204,
+        "height": 1600
+      },
+      "optimizedDimensions": {
+        "width": 1204,
+        "height": 1600
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags-before/before2.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "883e6c9574403c9f6a234251e48135e5241927a41fe5defa799f7cf9a883c5cd",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags-before/before3.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 139986,
+      "optimizedSize": 124336,
+      "dimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags-before/before3.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "4c7cf6e04ea1c4a78dddc28f442d8acbd95413dac8f4978b0e6191f0bc71b254",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags-before/before4.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 122928,
+      "optimizedSize": 111412,
+      "dimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags-before/before4.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "bf829883074a03d639fd9fb6e8d7e412b8d6f78f166bcacbb60f46dd7a22220d",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags/bag.jpg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 148643,
+      "optimizedSize": 135574,
+      "dimensions": {
+        "width": 1024,
+        "height": 937
+      },
+      "optimizedDimensions": {
+        "width": 1024,
+        "height": 937
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags/bag.jpg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "ef92f65877aa18823a6100aa81b360c002fbb668d24214affc32a3ca40144a40",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags/story-1.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 155601,
+      "optimizedSize": 128672,
+      "dimensions": {
+        "width": 1368,
+        "height": 899
+      },
+      "optimizedDimensions": {
+        "width": 1368,
+        "height": 899
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags/story-1.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "bbecef610eb8281a2c08d66471c9085f800f725a67dc03bc6f7d9b213fe7fbf5",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags/WhatsApp Image 2026-11-09 at 18.13.08.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 145311,
+      "optimizedSize": 129234,
+      "dimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags/WhatsApp Image 2026-11-09 at 18.13.08.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "3f4519e10308db6ddca0eb105f7f765ed20d5af29b3ef30bb60fb8e2b7f1eaaa",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags/WhatsApp Image 2026-11-09 at 18.13.09.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 145878,
+      "optimizedSize": 131522,
+      "dimensions": {
+        "width": 1280,
+        "height": 963
+      },
+      "optimizedDimensions": {
+        "width": 1280,
+        "height": 963
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags/WhatsApp Image 2026-11-09 at 18.13.09.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "921cd4e58788674e8d17555d6cb0e2412e8f28d192021f73e704c171d1072439",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags/WhatsApp Image 2026-11-09 at 18.13.11.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 142936,
+      "optimizedSize": 127376,
+      "dimensions": {
+        "width": 1280,
+        "height": 963
+      },
+      "optimizedDimensions": {
+        "width": 1280,
+        "height": 963
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags/WhatsApp Image 2026-11-09 at 18.13.11.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "71e549c2f500f55be40695044ae7eef1c3976a9f445bf52f7b723579b819efa0",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags/WhatsApp Image 2026-11-09 at 18.13.12 (1).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 120895,
+      "optimizedSize": 106986,
+      "dimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags/WhatsApp Image 2026-11-09 at 18.13.12 (1).jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "61756af0de1211b8c91c1272fbfcd69c71528561a21230b694ad095e2ecb541d",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags/WhatsApp Image 2026-11-09 at 18.13.12.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 137528,
+      "optimizedSize": 131520,
+      "dimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags/WhatsApp Image 2026-11-09 at 18.13.12.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "851fbc8f15e4a2e66c5d97d5a71c1688208667f69fc4b0615c22cc4ace9d5dc5",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags/WhatsApp Image 2026-11-09 at 18.13.29 (1).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 138736,
+      "optimizedSize": 124136,
+      "dimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags/WhatsApp Image 2026-11-09 at 18.13.29 (1).jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "2936831f56b6d5365754fbe60c95eac4f72089e24407f82dc8a93531ed559a7e",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags/WhatsApp Image 2026-11-09 at 18.13.29 (2).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 135954,
+      "optimizedSize": 119168,
+      "dimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags/WhatsApp Image 2026-11-09 at 18.13.29 (2).jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "eb2c7e0d62db7207295cdf0432dbc3a7d39c9cb82a298acc28d8c78fd65f16d0",
+      "frames": null
+    },
+    {
+      "path": "public/images/bags/WhatsApp Image 2026-11-09 at 18.13.29.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 156376,
+      "optimizedSize": 156340,
+      "dimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/bags/WhatsApp Image 2026-11-09 at 18.13.29.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "acf52dda87e29acd2c09e37daa8e59bcf3b408f7657177ae107263b5112c4fc6",
+      "frames": null
+    },
+    {
+      "path": "public/images/dye-sublimation/team.jpg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 342406,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 960,
+        "height": 1280
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "not-smaller",
+      "optimizationReason": "The generated file was not smaller; the source remains in use.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "f3161b0e85841842903e06d4f4099cd4a6d87a5057305151092b6b184a0a923c",
+      "frames": null
+    },
+    {
+      "path": "public/images/dye-sublimation/WhatsApp Image 2026-11-10 at 09.50.24 (1).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 346848,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 960,
+        "height": 1280
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "not-smaller",
+      "optimizationReason": "The generated file was not smaller; the source remains in use.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "94636b9a561642b80c758b69677b9fb07d346100d81808e445a8da29fa3dfb7c",
+      "frames": null
+    },
+    {
+      "path": "public/images/dye-sublimation/WhatsApp Image 2026-11-10 at 09.50.24.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 336268,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 960,
+        "height": 1280
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "not-smaller",
+      "optimizationReason": "The generated file was not smaller; the source remains in use.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "8ff7b7c0461b8dbc95e9a2c1c7a19c22c908d31d6644d435c832d32c9f778906",
+      "frames": null
+    },
+    {
+      "path": "public/images/dye-sublimation/WhatsApp Image 2026-11-10 at 09.50.25 (1).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 342406,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 960,
+        "height": 1280
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "not-smaller",
+      "optimizationReason": "The generated file was not smaller; the source remains in use.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "f3161b0e85841842903e06d4f4099cd4a6d87a5057305151092b6b184a0a923c",
+      "frames": null
+    },
+    {
+      "path": "public/images/dye-sublimation/WhatsApp Image 2026-11-10 at 09.50.25.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 343810,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 960,
+        "height": 1280
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "not-smaller",
+      "optimizationReason": "The generated file was not smaller; the source remains in use.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "b19afbaf9b33a2cedcb588dcd702aac598fcc1cf8c2e0e3cc3a3cbed824a10d2",
+      "frames": null
+    },
+    {
+      "path": "public/images/dye-sublimation/WhatsApp Image 2026-11-10 at 09.50.26.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 341290,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 960,
+        "height": 1280
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "not-smaller",
+      "optimizationReason": "The generated file was not smaller; the source remains in use.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "9ede2b807218db3e0b0cd9c2d891fe3b5779ea0d0e29d587714bdabea56452ce",
+      "frames": null
+    },
+    {
+      "path": "public/images/dye-sublimation/WhatsApp Image 2026-11-20 at 19.53.24 (1).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 146542,
+      "optimizedSize": 100976,
+      "dimensions": {
+        "width": 899,
+        "height": 1599
+      },
+      "optimizedDimensions": {
+        "width": 899,
+        "height": 1599
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/dye-sublimation/WhatsApp Image 2026-11-20 at 19.53.24 (1).jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "50880094417bdb5f2de1b4133d44cbef430a04c376bc8faff1f16872a2646e61",
+      "frames": null
+    },
+    {
+      "path": "public/images/dye-sublimation/WhatsApp Image 2026-11-20 at 19.53.24 (2).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 126790,
+      "optimizedSize": 77118,
+      "dimensions": {
+        "width": 1198,
+        "height": 1600
+      },
+      "optimizedDimensions": {
+        "width": 1198,
+        "height": 1600
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/dye-sublimation/WhatsApp Image 2026-11-20 at 19.53.24 (2).jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "67fbd68a73d37e9f6469ade79b90ef7d2c098b8459503eb28d6a112bb3fa20ea",
+      "frames": null
+    },
+    {
+      "path": "public/images/dye-sublimation/WhatsApp Image 2026-11-20 at 19.53.24 (3).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 152456,
+      "optimizedSize": 106454,
+      "dimensions": {
+        "width": 1067,
+        "height": 1600
+      },
+      "optimizedDimensions": {
+        "width": 1067,
+        "height": 1600
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/dye-sublimation/WhatsApp Image 2026-11-20 at 19.53.24 (3).jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "b7bfe80f5e38b8e4c37f97f4d93f236f8f9d3dfe5ada5c537da3cbad37f096b4",
+      "frames": null
+    },
+    {
+      "path": "public/images/dye-sublimation/WhatsApp Image 2026-11-20 at 19.53.24.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 142005,
+      "optimizedSize": 102548,
+      "dimensions": {
+        "width": 899,
+        "height": 1599
+      },
+      "optimizedDimensions": {
+        "width": 899,
+        "height": 1599
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/dye-sublimation/WhatsApp Image 2026-11-20 at 19.53.24.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "67750b3c63ff5f2a19311889757e6a3132d3721afd03cd7d6dc365f51263b0d1",
+      "frames": null
+    },
+    {
+      "path": "public/images/dye-sublimation/WhatsApp Image 2026-11-20 at 19.53.25.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 145945,
+      "optimizedSize": 94436,
+      "dimensions": {
+        "width": 1198,
+        "height": 1600
+      },
+      "optimizedDimensions": {
+        "width": 1198,
+        "height": 1600
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/dye-sublimation/WhatsApp Image 2026-11-20 at 19.53.25.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "cc0a7a9678f4c9713ee07968feae7f71d0ade189ccc1652aa919eec1ca0a0215",
+      "frames": null
+    },
+    {
+      "path": "public/images/dye-sublimation/WhatsApp Image 2026-12-02 at 10.24.09.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 320112,
+      "optimizedSize": 259688,
+      "dimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "optimizedDimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/dye-sublimation/WhatsApp Image 2026-12-02 at 10.24.09.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "5470193e2dcbbfceebaded1312cd69b037cdf94bd38546764a49a8257038a73e",
+      "frames": null
+    },
+    {
+      "path": "public/images/dye-sublimation/WhatsApp Image 2026-12-02 at 10.25.53 (1).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 282546,
+      "optimizedSize": 229946,
+      "dimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "optimizedDimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/dye-sublimation/WhatsApp Image 2026-12-02 at 10.25.53 (1).jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "9074d8438fc9d6ab30f8b20bb24d88d34e0034489df3f72429992ef0b93d9dd0",
+      "frames": null
+    },
+    {
+      "path": "public/images/dye-sublimation/WhatsApp Image 2026-12-02 at 10.25.53.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 260215,
+      "optimizedSize": 197090,
+      "dimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "optimizedDimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/dye-sublimation/WhatsApp Image 2026-12-02 at 10.25.53.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "f4b97262611f9cabf7ff948e9dabc1e9dc516fc74d4c421f039be9d3821d4dcb",
+      "frames": null
+    },
+    {
+      "path": "public/images/footwear/01.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 38414,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 800,
+        "height": 600
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "not-smaller",
+      "optimizationReason": "The generated file was not smaller; the source remains in use.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "f2895010a793d88db9fd70eb083cfd61ab712c52260892c3af05013bf18aa00c",
+      "frames": null
+    },
+    {
+      "path": "public/images/footwear/02.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 67457,
+      "optimizedSize": 66220,
+      "dimensions": {
+        "width": 1280,
+        "height": 960
+      },
+      "optimizedDimensions": {
+        "width": 1280,
+        "height": 960
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/footwear/02.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "cd73ec194509276d5663570f6693b387f94c93dc5019d0bb2cd5707c3e437468",
+      "frames": null
+    },
+    {
+      "path": "public/images/footwear/03.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 68027,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 1280,
+        "height": 960
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "not-smaller",
+      "optimizationReason": "The generated file was not smaller; the source remains in use.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "cbe4ecdc8e43161f69a99bde5f0cde515d8759f17e04662ebccae1b10883f55b",
+      "frames": null
+    },
+    {
+      "path": "public/images/footwear/04.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 66318,
+      "optimizedSize": 65206,
+      "dimensions": {
+        "width": 1280,
+        "height": 960
+      },
+      "optimizedDimensions": {
+        "width": 1280,
+        "height": 960
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/footwear/04.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "f31852337543316e2873928d97ba6048d1b039a8207b56a47023effe3c21b43f",
+      "frames": null
+    },
+    {
+      "path": "public/images/footwear/05.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 67102,
+      "optimizedSize": 65564,
+      "dimensions": {
+        "width": 1280,
+        "height": 960
+      },
+      "optimizedDimensions": {
+        "width": 1280,
+        "height": 960
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/footwear/05.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "0b063dc01c66f3f79355fcfee6409c2b20005f2916a26073d5ba1dfb2be4c042",
+      "frames": null
+    },
+    {
+      "path": "public/images/footwear/06.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 82930,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 1280,
+        "height": 960
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "not-smaller",
+      "optimizationReason": "The generated file was not smaller; the source remains in use.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "0f3587ffe8f15eb6833966f14e513f194fc06864df4ef3ad30b8e1ea3bc751f0",
+      "frames": null
+    },
+    {
+      "path": "public/images/footwear/07.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 77735,
+      "optimizedSize": 75930,
+      "dimensions": {
+        "width": 960,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 960,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/footwear/07.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "7a2680c23ea23406347860aeadbedef4632f31e2e1a3b28cf1a180af3caeb075",
+      "frames": null
+    },
+    {
+      "path": "public/images/footwear/08.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 63771,
+      "optimizedSize": 59986,
+      "dimensions": {
+        "width": 960,
+        "height": 960
+      },
+      "optimizedDimensions": {
+        "width": 960,
+        "height": 960
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/footwear/08.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "aff7485fa0e984d458b289b9163f7d4dd9c2a797093b6c63c6a8b357cd178ca2",
+      "frames": null
+    },
+    {
+      "path": "public/images/footwear/09.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 85606,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 2048,
+        "height": 1365
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "not-smaller",
+      "optimizationReason": "The generated file was not smaller; the source remains in use.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "50d1cb812479a63453ccb8f852065149598507512bbdfe2bd0b86618def019b8",
+      "frames": null
+    },
+    {
+      "path": "public/images/footwear/10.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 14143,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 712,
+        "height": 474
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "not-smaller",
+      "optimizationReason": "The generated file was not smaller; the source remains in use.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "842465631bad2143c3218368b08b2bb418d588796e4778010f08ad54232881ae",
+      "frames": null
+    },
+    {
+      "path": "public/images/footwear/11.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 88723,
+      "optimizedSize": 86386,
+      "dimensions": {
+        "width": 2048,
+        "height": 1365
+      },
+      "optimizedDimensions": {
+        "width": 2048,
+        "height": 1365
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/footwear/11.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "0bae362b47c2619340633bcd6388738e7a74d10ec28150d66ac69f0f0b30d6fc",
+      "frames": null
+    },
+    {
+      "path": "public/images/footwear/12.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 100860,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 1080,
+        "height": 720
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "not-smaller",
+      "optimizationReason": "The generated file was not smaller; the source remains in use.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "55c69aa216b197b94e94fa8625e41b732ed07312dc6f3f949e7581829440f900",
+      "frames": null
+    },
+    {
+      "path": "public/images/footwear/13.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 75664,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 1080,
+        "height": 720
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "not-smaller",
+      "optimizationReason": "The generated file was not smaller; the source remains in use.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "de06f54558018bac98b4a0839cc53fec97b9b9d0e1b68a8f683286cf707caab4",
+      "frames": null
+    },
+    {
+      "path": "public/images/footwear/14.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 39852,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "not-smaller",
+      "optimizationReason": "The generated file was not smaller; the source remains in use.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "3dd21804929411df61f8c104644e9925e4cd1bbc59598b8f8008f906bc66c594",
+      "frames": null
+    },
+    {
+      "path": "public/images/footwear/15.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 75955,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 1080,
+        "height": 720
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "not-smaller",
+      "optimizationReason": "The generated file was not smaller; the source remains in use.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "4c55dd6b76f8162ac2198644c099e38119f2e4c0df8deeb2ae94a803a996e285",
+      "frames": null
+    },
+    {
+      "path": "public/images/footwear/16.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 63383,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 1086,
+        "height": 724
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "not-smaller",
+      "optimizationReason": "The generated file was not smaller; the source remains in use.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "ee63900ec5577dd6d71d749ed132e42e70254b7845ed2343278b9dac98e1fe7b",
+      "frames": null
+    },
+    {
+      "path": "public/images/footwear/17.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 217229,
+      "optimizedSize": 172106,
+      "dimensions": {
+        "width": 1600,
+        "height": 1204
+      },
+      "optimizedDimensions": {
+        "width": 1600,
+        "height": 1204
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/footwear/17.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "77daf3916410b970f0a6d7762e2bcd1fc6b91d8ed3fd3ff54d7de275d5677855",
+      "frames": null
+    },
+    {
+      "path": "public/images/footwear/sneakers.jpg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 149506,
+      "optimizedSize": 129552,
+      "dimensions": {
+        "width": 1305,
+        "height": 988
+      },
+      "optimizedDimensions": {
+        "width": 1305,
+        "height": 988
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/footwear/sneakers.jpg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "7d88d3c955f2cff7dbe46f79fb41f8392a86ce1171fb94d96cfaeed4d15e5aa5",
+      "frames": null
+    },
+    {
+      "path": "public/images/footwear/WhatsApp Image 2026-11-09 at 10.36.47.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 130468,
+      "optimizedSize": 106344,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "optimizedDimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/footwear/WhatsApp Image 2026-11-09 at 10.36.47.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "d31d21b75ce2d2b1390ad8cf2e5540607219dae4939d01e368f6c50cd87c4cee",
+      "frames": null
+    },
+    {
+      "path": "public/images/footwear/WhatsApp Image 2026-11-11 at 17.31.55.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 101298,
+      "optimizedSize": 81046,
+      "dimensions": {
+        "width": 1372,
+        "height": 741
+      },
+      "optimizedDimensions": {
+        "width": 1372,
+        "height": 741
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/footwear/WhatsApp Image 2026-11-11 at 17.31.55.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "dae12d7a4272d7df60df4e0d0b8e8569fd12a4923f4d2ab959573878a72bd6f7",
+      "frames": null
+    },
+    {
+      "path": "public/images/logo.jpg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 7562,
+      "optimizedSize": 5432,
+      "dimensions": {
+        "width": 200,
+        "height": 200
+      },
+      "optimizedDimensions": {
+        "width": 200,
+        "height": 200
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/logo.jpg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "d235b4dcdfce42bcbf3493de054e9d57bda96c402590266acd7068996c53bda5",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/after5.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 199920,
+      "optimizedSize": 147340,
+      "dimensions": {
+        "width": 1600,
+        "height": 1204
+      },
+      "optimizedDimensions": {
+        "width": 1600,
+        "height": 1204
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/after5.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "ad2032fcf681cf81c6c0d5e5a8c59ef7bb58c8008e8ecd964b4606fa8e3ba394",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/story-1.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 155601,
+      "optimizedSize": 128672,
+      "dimensions": {
+        "width": 1368,
+        "height": 899
+      },
+      "optimizedDimensions": {
+        "width": 1368,
+        "height": 899
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/story-1.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "bbecef610eb8281a2c08d66471c9085f800f725a67dc03bc6f7d9b213fe7fbf5",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/story-2.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 96231,
+      "optimizedSize": 81262,
+      "dimensions": {
+        "width": 1280,
+        "height": 956
+      },
+      "optimizedDimensions": {
+        "width": 1280,
+        "height": 956
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/story-2.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "e0fee912057cc0c2a606b6185ec61f669379912df4162506cefd994a9a36531f",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/story1.jpg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 45273,
+      "optimizedSize": 29560,
+      "dimensions": {
+        "width": 1024,
+        "height": 682
+      },
+      "optimizedDimensions": {
+        "width": 1024,
+        "height": 682
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/story1.jpg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "cfb16aa7e87961deaf084449423ae698b66d7c5ca057168f67c0afb46ca5adfc",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/story3.jpg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 297885,
+      "optimizedSize": 246652,
+      "dimensions": {
+        "width": 2048,
+        "height": 1542
+      },
+      "optimizedDimensions": {
+        "width": 2048,
+        "height": 1542
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/story3.jpg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "02c58e8dde9398be81ad45d06047f0985af7f129a4ad036cc3f428f62fde9b1a",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-11-09 at 10.36.24.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 131990,
+      "optimizedSize": 89244,
+      "dimensions": {
+        "width": 960,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 960,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-11-09 at 10.36.24.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "fd2027ef3c90a915193d98675f8e884e698ffb777c6e2438b3b93d725c718820",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-11-09 at 10.36.25.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 167317,
+      "optimizedSize": 123288,
+      "dimensions": {
+        "width": 960,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 960,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-11-09 at 10.36.25.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "18539f50fc5be1852b48c6952af511882fd54a43fca740388b3c692cbf8a14d1",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-11-09 at 10.36.45.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 40874,
+      "optimizedSize": 36508,
+      "dimensions": {
+        "width": 201,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 201,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-11-09 at 10.36.45.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "b0eee160d9a106b0aac3e31ad3b8f76ae9a292c3005420fe0e4418ca472c572f",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-11-09 at 10.36.48 (1).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 267300,
+      "optimizedSize": 190062,
+      "dimensions": {
+        "width": 1200,
+        "height": 1600
+      },
+      "optimizedDimensions": {
+        "width": 1200,
+        "height": 1600
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-11-09 at 10.36.48 (1).jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "7561dc0bed2e534f23d8896d93d3b7c56cb8fd2fc1cfff4521f3e941977374e0",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-11-09 at 10.36.49.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 365622,
+      "optimizedSize": 255924,
+      "dimensions": {
+        "width": 1200,
+        "height": 1600
+      },
+      "optimizedDimensions": {
+        "width": 1200,
+        "height": 1600
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-11-09 at 10.36.49.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "6781e5c9c6567d040d702fab6a551ebb63e4f18fdd6af8fe4be1314f90280b36",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.24.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 134548,
+      "optimizedSize": 123100,
+      "dimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.24.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "691a4de75ca2553edaa78615973061c0ad7c91d9c897dc1c978acb8b6b487848",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.25 (1).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 153728,
+      "optimizedSize": 146582,
+      "dimensions": {
+        "width": 1280,
+        "height": 963
+      },
+      "optimizedDimensions": {
+        "width": 1280,
+        "height": 963
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.25 (1).jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "5becd5284646f2f220a8a0805c263494debe3659fac9a0311db160c5fcdae2f9",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.25.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 126674,
+      "optimizedSize": 112466,
+      "dimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.25.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "8247cd8fb715d35f7959ac103c59ec7e5c36b73fe468f61661ccc46ea74ee89c",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.26.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 143557,
+      "optimizedSize": 132260,
+      "dimensions": {
+        "width": 1280,
+        "height": 963
+      },
+      "optimizedDimensions": {
+        "width": 1280,
+        "height": 963
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.26.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "2cac9b3d3c505701f4c714870b361f0dc764ade3cd304284878a57c0f7e7a9e6",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.41 (1).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 130550,
+      "optimizedSize": 114888,
+      "dimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.41 (1).jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "4031239c61e6084e51bb145a309279a7fb7419259f41b509cd77a68869f4f0d2",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.41.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 126482,
+      "optimizedSize": 113188,
+      "dimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.41.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "d6b98ac85b10d03b6d1c49814eea5abb3b746ad904579d20f99c26bb3d0bc9d7",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.42.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 140538,
+      "optimizedSize": 126694,
+      "dimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.42.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "e9fe1381656fc8d5446afc3e9a59075b5a6e021dac22930b7a0da4b89bb20d5b",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.43 (1).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 180012,
+      "optimizedSize": 177444,
+      "dimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.43 (1).jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "65f1756ff4893ed414d1b278b2ae0232eeaf586f2ebdf2bd005382d2f8743fec",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.43.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 149491,
+      "optimizedSize": 137014,
+      "dimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.43.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "33847adbced758030e048ddec95b00b421ed2543d5b2c1211b67c53382f03f47",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.44 (1).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 245546,
+      "optimizedSize": 195474,
+      "dimensions": {
+        "width": 1200,
+        "height": 1600
+      },
+      "optimizedDimensions": {
+        "width": 1200,
+        "height": 1600
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.44 (1).jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "c9371b6dda0018f4915b895e1292c7fb22442589fefdb4fdd80fd5705ad8a14f",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.44.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 147345,
+      "optimizedSize": 139202,
+      "dimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.44.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "16afd7472e35006e487db0a314769912cf8e14bbab3a52d2b67a009dcda6ddfb",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.45.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 218331,
+      "optimizedSize": 160328,
+      "dimensions": {
+        "width": 1200,
+        "height": 1600
+      },
+      "optimizedDimensions": {
+        "width": 1200,
+        "height": 1600
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.45.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "f41e1172275208658c3f19883b43152368021c3ceb05cfcc28e30e0722be5347",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.46 (1).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 251240,
+      "optimizedSize": 200728,
+      "dimensions": {
+        "width": 1200,
+        "height": 1600
+      },
+      "optimizedDimensions": {
+        "width": 1200,
+        "height": 1600
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.46 (1).jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "b0bf9a14b792138d6ca2b3f10773ae102a99009d7df7040763300070bc2662ed",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.46.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 216809,
+      "optimizedSize": 165660,
+      "dimensions": {
+        "width": 1200,
+        "height": 1600
+      },
+      "optimizedDimensions": {
+        "width": 1200,
+        "height": 1600
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-11-11 at 15.41.46.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "a4f0436d94f6b84f591c6a6baf0abbd107e23a81faa04a1b02ebd76f4d817f3e",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-12-02 at 10.25.16.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 223422,
+      "optimizedSize": 174416,
+      "dimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "optimizedDimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-12-02 at 10.25.16.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "c956f5c59bd6c620935baee729e0db6419680050524b774a7c25dc940e1657de",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-12-02 at 10.25.17.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 238829,
+      "optimizedSize": 200590,
+      "dimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "optimizedDimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-12-02 at 10.25.17.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "e111b71218e392945bbfa0a49693fd74b99077671d32c53327e7ff0e5225b047",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-12-02 at 10.25.19.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 225509,
+      "optimizedSize": 179446,
+      "dimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "optimizedDimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-12-02 at 10.25.19.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "38dd40757ece7dbda02e15070fa1d6f9c79e6e9d2eb9033fad5d9e948682b54c",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-12-02 at 10.25.21 (1).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 264145,
+      "optimizedSize": 226648,
+      "dimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "optimizedDimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-12-02 at 10.25.21 (1).jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "51cd8f5cd3f625aa1f271104bf1f0f62b04651c83a6458cc437dd44837fdc32d",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-12-02 at 10.25.21.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 224843,
+      "optimizedSize": 178300,
+      "dimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "optimizedDimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-12-02 at 10.25.21.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "2fe47f313b62919ec7cc2a9313e9c5627caa171bae63c0f3fa6b4416a4859aa1",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-12-02 at 10.25.22.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 196598,
+      "optimizedSize": 142282,
+      "dimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "optimizedDimensions": {
+        "width": 1536,
+        "height": 1536
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-12-02 at 10.25.22.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "97d57d877b1447a90fd70fbdbf9270673c267a699363acd272f422505142a979",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-12-03 at 19.35.05.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 123973,
+      "optimizedSize": 97190,
+      "dimensions": {
+        "width": 1280,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 1280,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-12-03 at 19.35.05.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "ff16feaa85df78557028b66e6f72d26bc8fed56886de73d6f087aec7fb291da2",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-12-03 at 19.35.06 (1).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 115325,
+      "optimizedSize": 89248,
+      "dimensions": {
+        "width": 1280,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 1280,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-12-03 at 19.35.06 (1).jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "7da0ffd902e5286d21f30caecf721da043d7019c14aa5f0c59e84d4c60a4817c",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-12-03 at 19.35.06.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 142058,
+      "optimizedSize": 129856,
+      "dimensions": {
+        "width": 1280,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 1280,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-12-03 at 19.35.06.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "22b140a9f2dba25a88569c27a5cae138ed8726c6f2773954d15fab29d835d5a3",
+      "frames": null
+    },
+    {
+      "path": "public/images/photo-stories/WhatsApp Image 2026-12-03 at 19.35.07.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 80633,
+      "optimizedSize": 57620,
+      "dimensions": {
+        "width": 975,
+        "height": 1011
+      },
+      "optimizedDimensions": {
+        "width": 975,
+        "height": 1011
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/photo-stories/WhatsApp Image 2026-12-03 at 19.35.07.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "7f97b98f60dfd57f1222129080397843a1990bd7849a215a9a90465833a8d974",
+      "frames": null
+    },
+    {
+      "path": "public/images/shoe-before/before1.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 163268,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "not-smaller",
+      "optimizationReason": "The generated file was not smaller; the source remains in use.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "df7166180e492b123e160676202bfb82212d9a3163d7f9017030ccba4f32f5dc",
+      "frames": null
+    },
+    {
+      "path": "public/images/shoe-before/before2.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 110734,
+      "optimizedSize": 97374,
+      "dimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/shoe-before/before2.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "a3a4a30de4eee71ccd67c43f64e8868f358b04bc596bd073d591ab7c20e95360",
+      "frames": null
+    },
+    {
+      "path": "public/images/shoe-before/before3.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 119898,
+      "optimizedSize": 108708,
+      "dimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "optimizedDimensions": {
+        "width": 963,
+        "height": 1280
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/shoe-before/before3.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "08fcf9ba4f15f192b10865232f6e8499fd67936a96f930d5cb766883e89e9cfd",
+      "frames": null
+    },
+    {
+      "path": "public/images/shoes-after/after1.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 137407,
+      "optimizedSize": 133496,
+      "dimensions": {
+        "width": 1280,
+        "height": 963
+      },
+      "optimizedDimensions": {
+        "width": 1280,
+        "height": 963
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/shoes-after/after1.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "0a44a6537824957b0b9d6c421ba1198d14e7f5dedc183a6348b56075039dbcbb",
+      "frames": null
+    },
+    {
+      "path": "public/images/shoes-after/WhatsApp Image 2026-11-11 at 15.47.00 (1).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 152375,
+      "optimizedSize": 139002,
+      "dimensions": {
+        "width": 1280,
+        "height": 963
+      },
+      "optimizedDimensions": {
+        "width": 1280,
+        "height": 963
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/shoes-after/WhatsApp Image 2026-11-11 at 15.47.00 (1).jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "5fad75183e4a7b9c8a13ed22b333d251cff7603bd8a21d03d02e39799fb244f8",
+      "frames": null
+    },
+    {
+      "path": "public/images/shoes-after/WhatsApp Image 2026-11-11 at 15.47.00 (2).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 132109,
+      "optimizedSize": 122588,
+      "dimensions": {
+        "width": 1280,
+        "height": 963
+      },
+      "optimizedDimensions": {
+        "width": 1280,
+        "height": 963
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/shoes-after/WhatsApp Image 2026-11-11 at 15.47.00 (2).jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "98afb985387a0d2f906a6f43caaaa5663fd01a3a179796c9dce0dfca1801e3d0",
+      "frames": null
+    },
+    {
+      "path": "public/images/shoes-after/WhatsApp Image 2026-11-11 at 15.47.00.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 174930,
+      "optimizedSize": 80692,
+      "dimensions": {
+        "width": 990,
+        "height": 976
+      },
+      "optimizedDimensions": {
+        "width": 990,
+        "height": 976
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/shoes-after/WhatsApp Image 2026-11-11 at 15.47.00.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "0432e58c5340e0a95c3d4e8e56153b4fff5770b0d716221271c22ee611585d5c",
+      "frames": null
+    },
+    {
+      "path": "public/images/shoes-after/WhatsApp Image 2026-11-11 at 15.47.01.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 138687,
+      "optimizedSize": 131218,
+      "dimensions": {
+        "width": 1280,
+        "height": 963
+      },
+      "optimizedDimensions": {
+        "width": 1280,
+        "height": 963
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/shoes-after/WhatsApp Image 2026-11-11 at 15.47.01.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "4bf6ce589b6f17bc8ffa1022c69efc7f0002da352df3dde7c47036f97ccabd92",
+      "frames": null
+    },
+    {
+      "path": "public/images/shoes-after/WhatsApp Image 2026-11-11 at 17.31.56 (1).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 90291,
+      "optimizedSize": 66670,
+      "dimensions": {
+        "width": 1204,
+        "height": 802
+      },
+      "optimizedDimensions": {
+        "width": 1204,
+        "height": 802
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/shoes-after/WhatsApp Image 2026-11-11 at 17.31.56 (1).jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "5c1ed7a4741b954f06563f081c9392412d3e0829a84757bc4cfcf94daada0afc",
+      "frames": null
+    },
+    {
+      "path": "public/images/shoes-after/WhatsApp Image 2026-11-11 at 17.31.56 (2).jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 130468,
+      "optimizedSize": 106344,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "optimizedDimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/shoes-after/WhatsApp Image 2026-11-11 at 17.31.56 (2).jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "d31d21b75ce2d2b1390ad8cf2e5540607219dae4939d01e368f6c50cd87c4cee",
+      "frames": null
+    },
+    {
+      "path": "public/images/shoes-after/WhatsApp Image 2026-11-11 at 17.31.56.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 98977,
+      "optimizedSize": 69182,
+      "dimensions": {
+        "width": 1447,
+        "height": 806
+      },
+      "optimizedDimensions": {
+        "width": 1447,
+        "height": 806
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/shoes-after/WhatsApp Image 2026-11-11 at 17.31.56.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "c4f7f2964be957e5be4125603c8ecbd6378e5b40c10c463f84f65f1ce5ac54ac",
+      "frames": null
+    },
+    {
+      "path": "public/images/story-1.jpeg",
+      "format": "jpeg",
+      "changeType": "unchanged",
+      "originalSize": 155601,
+      "optimizedSize": 128672,
+      "dimensions": {
+        "width": 1368,
+        "height": 899
+      },
+      "optimizedDimensions": {
+        "width": 1368,
+        "height": 899
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/images/story-1.jpeg.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "bbecef610eb8281a2c08d66471c9085f800f725a67dc03bc6f7d9b213fe7fbf5",
+      "frames": null
+    },
+    {
+      "path": "public/next.svg",
+      "format": "svg",
+      "changeType": "unchanged",
+      "originalSize": 1375,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 394,
+        "height": 80
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "skipped-vector",
+      "optimizationReason": "SVG is already a scalable vector format.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc",
+      "frames": null
+    },
+    {
+      "path": "public/vercel.svg",
+      "format": "svg",
+      "changeType": "unchanged",
+      "originalSize": 128,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 1155,
+        "height": 1000
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "skipped-vector",
+      "optimizationReason": "SVG is already a scalable vector format.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "f081337b2fee635b455b63275406a3e7f39d6a014e25ad90dab5a67e62a12ac4",
+      "frames": null
+    },
+    {
+      "path": "public/videos/blanket-after/blanket2.mp4",
+      "format": "mp4",
+      "changeType": "unchanged",
+      "originalSize": 5173211,
+      "optimizedSize": 3486479,
+      "dimensions": {
+        "width": 478,
+        "height": 850
+      },
+      "optimizedDimensions": {
+        "width": 478,
+        "height": 850
+      },
+      "durationSeconds": 21.751,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/videos/blanket-after/blanket2.mp4.optimized.mp4",
+      "posterPath": "public/media-optimized/posters/videos/blanket-after/blanket2.jpg",
+      "posterSize": 50940,
+      "sha256": "4f98746ca742a8442d4e53bec3820e07ab69ab4f136ac1683579ca3f50fc4eed"
+    },
+    {
+      "path": "public/videos/blanket-after/blanket3.mp4",
+      "format": "mp4",
+      "changeType": "unchanged",
+      "originalSize": 5173211,
+      "optimizedSize": 3486479,
+      "dimensions": {
+        "width": 478,
+        "height": 850
+      },
+      "optimizedDimensions": {
+        "width": 478,
+        "height": 850
+      },
+      "durationSeconds": 21.751,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/videos/blanket-after/blanket3.mp4.optimized.mp4",
+      "posterPath": "public/media-optimized/posters/videos/blanket-after/blanket3.jpg",
+      "posterSize": 50940,
+      "sha256": "4f98746ca742a8442d4e53bec3820e07ab69ab4f136ac1683579ca3f50fc4eed"
+    },
+    {
+      "path": "public/videos/blanket-before/blanket1.mp4",
+      "format": "mp4",
+      "changeType": "unchanged",
+      "originalSize": 2840317,
+      "optimizedSize": 1516644,
+      "dimensions": {
+        "width": 478,
+        "height": 850
+      },
+      "optimizedDimensions": {
+        "width": 478,
+        "height": 850
+      },
+      "durationSeconds": 12.229,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/videos/blanket-before/blanket1.mp4.optimized.mp4",
+      "posterPath": "public/media-optimized/posters/videos/blanket-before/blanket1.jpg",
+      "posterSize": 42140,
+      "sha256": "54ca37ccdee95d702312976fd964e83498b9b8735b0639b435c4f4e54d531de8"
+    },
+    {
+      "path": "public/videos/WhatsApp Video 2026-11-07 at 21.25.15.mp4",
+      "format": "mp4",
+      "changeType": "unchanged",
+      "originalSize": 1114309,
+      "optimizedSize": 935426,
+      "dimensions": {
+        "width": 480,
+        "height": 854
+      },
+      "optimizedDimensions": {
+        "width": 480,
+        "height": 854
+      },
+      "durationSeconds": 8.71,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/videos/WhatsApp Video 2026-11-07 at 21.25.15.mp4.optimized.mp4",
+      "posterPath": "public/media-optimized/posters/videos/WhatsApp Video 2026-11-07 at 21.25.15.jpg",
+      "posterSize": 46364,
+      "sha256": "3fcbdff6798fe601f05a936d871b6e3ba8cabd27abbb987a38099d0e0542e94a"
+    },
+    {
+      "path": "public/videos/WhatsApp Video 2026-11-07 at 21.25.25.mp4",
+      "format": "mp4",
+      "changeType": "unchanged",
+      "originalSize": 5006588,
+      "optimizedSize": 3410679,
+      "dimensions": {
+        "width": 478,
+        "height": 850
+      },
+      "optimizedDimensions": {
+        "width": 478,
+        "height": 850
+      },
+      "durationSeconds": 21.241,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/videos/WhatsApp Video 2026-11-07 at 21.25.25.mp4.optimized.mp4",
+      "posterPath": "public/media-optimized/posters/videos/WhatsApp Video 2026-11-07 at 21.25.25.jpg",
+      "posterSize": 44892,
+      "sha256": "ca92b0fb6c09c82d80ece63c637d6856025fec3d0134b7813db4d589e41f31e8"
+    },
+    {
+      "path": "public/videos/WhatsApp Video 2026-11-08 at 14.48.15.mp4",
+      "format": "mp4",
+      "changeType": "unchanged",
+      "originalSize": 2014829,
+      "optimizedSize": 1210863,
+      "dimensions": {
+        "width": 478,
+        "height": 850
+      },
+      "optimizedDimensions": {
+        "width": 478,
+        "height": 850
+      },
+      "durationSeconds": 10.943,
+      "videoCodec": "h264",
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/videos/WhatsApp Video 2026-11-08 at 14.48.15.mp4.optimized.mp4",
+      "posterPath": "public/media-optimized/posters/videos/WhatsApp Video 2026-11-08 at 14.48.15.jpg",
+      "posterSize": 56410,
+      "sha256": "68ce3e8b277183ca3629938d1545fd8081be8532e67df9c093ed3ad820ec0726"
+    },
+    {
+      "path": "public/videos/WhatsApp Video 2026-11-10 at 09.50.29.mp4",
+      "format": "mp4",
+      "changeType": "unchanged",
+      "originalSize": 3614590,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 464,
+        "height": 832
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": 20.027,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "optimizationStatus": "not-smaller",
+      "optimizationReason": "The generated file was not smaller; the source remains in use.",
+      "outputPath": null,
+      "posterPath": "public/media-optimized/posters/videos/WhatsApp Video 2026-11-10 at 09.50.29.jpg",
+      "posterSize": 69782,
+      "sha256": "9d3234b24e73a243f8316e3b22b6978b7fae7af38a949e7cb6441d2b9f25e36e"
+    },
+    {
+      "path": "public/videos/WhatsApp Video 2026-11-10 at 12.15.52.mp4",
+      "format": "mp4",
+      "changeType": "unchanged",
+      "originalSize": 2003740,
+      "optimizedSize": 1513607,
+      "dimensions": {
+        "width": 478,
+        "height": 850
+      },
+      "optimizedDimensions": {
+        "width": 478,
+        "height": 850
+      },
+      "durationSeconds": 13.106,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/videos/WhatsApp Video 2026-11-10 at 12.15.52.mp4.optimized.mp4",
+      "posterPath": "public/media-optimized/posters/videos/WhatsApp Video 2026-11-10 at 12.15.52.jpg",
+      "posterSize": 34822,
+      "sha256": "bc4c3c195f30c3a8892524297a4903d3ae172da4bbc86b9c146b06f40acc07e3"
+    },
+    {
+      "path": "public/videos/WhatsApp Video 2026-11-11 at 15.41.40.mp4",
+      "format": "mp4",
+      "changeType": "unchanged",
+      "originalSize": 4254363,
+      "optimizedSize": 2544103,
+      "dimensions": {
+        "width": 478,
+        "height": 850
+      },
+      "optimizedDimensions": {
+        "width": 478,
+        "height": 850
+      },
+      "durationSeconds": 18.154,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/videos/WhatsApp Video 2026-11-11 at 15.41.40.mp4.optimized.mp4",
+      "posterPath": "public/media-optimized/posters/videos/WhatsApp Video 2026-11-11 at 15.41.40.jpg",
+      "posterSize": 65308,
+      "sha256": "172f6075f106e4afeee3af1bd1e71157d5b269f4c8e7c5c727611e75a1127aac"
+    },
+    {
+      "path": "public/videos/WhatsApp Video 2026-11-11 at 15.41.46.mp4",
+      "format": "mp4",
+      "changeType": "unchanged",
+      "originalSize": 3523689,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 480,
+        "height": 854
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": 27.506,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "optimizationStatus": "not-smaller",
+      "optimizationReason": "The generated file was not smaller; the source remains in use.",
+      "outputPath": null,
+      "posterPath": "public/media-optimized/posters/videos/WhatsApp Video 2026-11-11 at 15.41.46.jpg",
+      "posterSize": 65797,
+      "sha256": "fe6203b269ae635ef146c3b11f7c9a233f580d0e3f8e58e2f7e24b66ebf4713c"
+    },
+    {
+      "path": "public/videos/WhatsApp Video 2026-11-14 at 18.01.54.mp4",
+      "format": "mp4",
+      "changeType": "unchanged",
+      "originalSize": 7201011,
+      "optimizedSize": 2488807,
+      "dimensions": {
+        "width": 478,
+        "height": 850
+      },
+      "optimizedDimensions": {
+        "width": 478,
+        "height": 850
+      },
+      "durationSeconds": 30.611,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/videos/WhatsApp Video 2026-11-14 at 18.01.54.mp4.optimized.mp4",
+      "posterPath": "public/media-optimized/posters/videos/WhatsApp Video 2026-11-14 at 18.01.54.jpg",
+      "posterSize": 43452,
+      "sha256": "cd35a9bb6aa69f3d97415f69ed00cb177e061a54695b109c587c65873728b14c"
+    },
+    {
+      "path": "public/videos/WhatsApp Video 2026-12-02 at 10.24.39.mp4",
+      "format": "mp4",
+      "changeType": "unchanged",
+      "originalSize": 10260138,
+      "optimizedSize": 4185363,
+      "dimensions": {
+        "width": 576,
+        "height": 1024
+      },
+      "optimizedDimensions": {
+        "width": 576,
+        "height": 1024
+      },
+      "durationSeconds": 24.049,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/videos/WhatsApp Video 2026-12-02 at 10.24.39.mp4.optimized.mp4",
+      "posterPath": "public/media-optimized/posters/videos/WhatsApp Video 2026-12-02 at 10.24.39.jpg",
+      "posterSize": 36771,
+      "sha256": "33238477b3fb1486b5f18a36fcd5c5485714e2f64a5d9ec78ff81a8fb2680975"
+    },
+    {
+      "path": "public/videos/WhatsApp Video 2026-12-02 at 10.25.13.mp4",
+      "format": "mp4",
+      "changeType": "unchanged",
+      "originalSize": 13152280,
+      "optimizedSize": 5127158,
+      "dimensions": {
+        "width": 576,
+        "height": 1024
+      },
+      "optimizedDimensions": {
+        "width": 576,
+        "height": 1024
+      },
+      "durationSeconds": 30.645,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/videos/WhatsApp Video 2026-12-02 at 10.25.13.mp4.optimized.mp4",
+      "posterPath": "public/media-optimized/posters/videos/WhatsApp Video 2026-12-02 at 10.25.13.jpg",
+      "posterSize": 46312,
+      "sha256": "b2123ccce9e4ea2d0eee556f548748ee65bec4275babad7f2fd0c8c5160db905"
+    },
+    {
+      "path": "public/videos/WhatsApp Video 2026-12-02 at 10.25.23.mp4",
+      "format": "mp4",
+      "changeType": "unchanged",
+      "originalSize": 3958300,
+      "optimizedSize": 1523305,
+      "dimensions": {
+        "width": 576,
+        "height": 1024
+      },
+      "optimizedDimensions": {
+        "width": 576,
+        "height": 1024
+      },
+      "durationSeconds": 9.26,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/videos/WhatsApp Video 2026-12-02 at 10.25.23.mp4.optimized.mp4",
+      "posterPath": "public/media-optimized/posters/videos/WhatsApp Video 2026-12-02 at 10.25.23.jpg",
+      "posterSize": 65535,
+      "sha256": "e27f132e274f9ba2dee0ff8c0e55cc8cfe6847db54ac1891c8c901fef4710752"
+    },
+    {
+      "path": "public/videos/WhatsApp Video 2026-12-02 at 10.25.52.mp4",
+      "format": "mp4",
+      "changeType": "unchanged",
+      "originalSize": 14670337,
+      "optimizedSize": 7320120,
+      "dimensions": {
+        "width": 576,
+        "height": 1024
+      },
+      "optimizedDimensions": {
+        "width": 576,
+        "height": 1024
+      },
+      "durationSeconds": 34.265,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/videos/WhatsApp Video 2026-12-02 at 10.25.52.mp4.optimized.mp4",
+      "posterPath": "public/media-optimized/posters/videos/WhatsApp Video 2026-12-02 at 10.25.52.jpg",
+      "posterSize": 96321,
+      "sha256": "26c2bc216ea55cd56f343de536904ab951575fb2299bf02e10c1eb80247af2b2"
+    },
+    {
+      "path": "public/window.svg",
+      "format": "svg",
+      "changeType": "unchanged",
+      "originalSize": 385,
+      "optimizedSize": null,
+      "dimensions": {
+        "width": 16,
+        "height": 16
+      },
+      "optimizedDimensions": null,
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "skipped-vector",
+      "optimizationReason": "SVG is already a scalable vector format.",
+      "outputPath": null,
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "644768c4aaeb4767bce293344eeb0c125fb804a94d801440424072202d85e3a1",
+      "frames": null
+    }
+  ]
+}
