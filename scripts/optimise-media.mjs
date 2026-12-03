@@ -134,6 +134,16 @@ async function hashFile(filePath) {
   return hash.digest("hex");
 }
 
+async function isCommandAvailable(command) {
+  try {
+    await execFile(command, ["-version"]);
+    return true;
+  } catch (error) {
+    if (error.code === "ENOENT") return false;
+    throw error;
+  }
+}
+
 function getFormat(filePath) {
   const extension = path.extname(filePath).toLowerCase();
   if (extension === ".jpg" || extension === ".jpeg") return "jpeg";
@@ -362,42 +372,38 @@ async function createVideoDerivative(sourcePath, outputPath) {
 }
 
 async function createPoster(sourcePath, posterPath, shouldRefresh) {
-  try {
-    if (!shouldRefresh) {
-      try {
-        return (await fs.stat(posterPath)).size;
-      } catch (error) {
-        if (error.code !== "ENOENT") throw error;
-      }
-    }
-    await ensureParentDirectory(posterPath);
-    const temporaryPath = `${posterPath}.tmp-${process.pid}.jpg`;
+  if (!shouldRefresh) {
     try {
-      await execFile("ffmpeg", [
-        "-hide_banner",
-        "-loglevel",
-        "error",
-        "-nostdin",
-        "-y",
-        "-ss",
-        "0.5",
-        "-i",
-        sourcePath,
-        "-frames:v",
-        "1",
-        "-vf",
-        "scale=w='min(960,iw)':h=-2",
-        "-q:v",
-        "3",
-        temporaryPath,
-      ]);
-      await fs.rename(temporaryPath, posterPath);
       return (await fs.stat(posterPath)).size;
-    } finally {
-      await fs.rm(temporaryPath, { force: true });
+    } catch (error) {
+      if (error.code !== "ENOENT") throw error;
     }
-  } catch (error) {
-    return { error: error.message };
+  }
+  await ensureParentDirectory(posterPath);
+  const temporaryPath = `${posterPath}.tmp-${process.pid}.jpg`;
+  try {
+    await execFile("ffmpeg", [
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-nostdin",
+      "-y",
+      "-ss",
+      "0.5",
+      "-i",
+      sourcePath,
+      "-frames:v",
+      "1",
+      "-vf",
+      "scale=w='min(960,iw)':h=-2",
+      "-q:v",
+      "3",
+      temporaryPath,
+    ]);
+    await fs.rename(temporaryPath, posterPath);
+    return (await fs.stat(posterPath)).size;
+  } finally {
+    await fs.rm(temporaryPath, { force: true });
   }
 }
 
@@ -415,7 +421,7 @@ function carryPreviousResult(current, previous) {
   };
 }
 
-async function processMedia(filePath, previous, renameSource) {
+async function processMedia(filePath, previous, renameSource, videoToolsAvailable) {
   const stat = await fs.stat(filePath);
   const relativePath = toProjectPath(filePath);
   const publicRelativePath = getPublicRelativePath(filePath);
@@ -462,6 +468,12 @@ async function processMedia(filePath, previous, renameSource) {
       return current;
     }
   } else if (videoExtensions.has(extension)) {
+    if (!videoToolsAvailable) {
+      current.optimizationStatus = "skipped-tools-unavailable";
+      current.optimizationReason =
+        "Video optimization requires both ffprobe and ffmpeg; the original video is retained.";
+      return current;
+    }
     try {
       Object.assign(current, await readVideoMetadata(filePath));
     } catch (error) {
@@ -575,22 +587,12 @@ async function processMedia(filePath, previous, renameSource) {
     }
 
     if (posterOutputPath) {
-      const posterSize = await createPoster(
+      current.posterSize = await createPoster(
         filePath,
         posterOutputPath,
         forceFull || !previous || previous.sha256 !== current.sha256,
       );
-      if (typeof posterSize === "number") {
-        current.posterPath = posterProjectPath;
-        current.posterSize = posterSize;
-      } else {
-        current.optimizationReason = [
-          current.optimizationReason,
-          `Poster generation failed: ${posterSize.error}`,
-        ]
-          .filter(Boolean)
-          .join(" ");
-      }
+      current.posterPath = posterProjectPath;
     }
   } catch (error) {
     current.optimizationStatus = "failed";
@@ -864,6 +866,26 @@ async function main() {
   )).sort();
   const currentPaths = new Set(mediaPaths.map(toProjectPath));
   const selectedMediaPaths = mediaPaths.filter(isSelectedMedia);
+  const selectedVideos = selectedMediaPaths.filter((filePath) =>
+    videoExtensions.has(path.extname(filePath).toLowerCase()),
+  );
+  let videoToolsAvailable = true;
+  if (selectedVideos.length > 0) {
+    const [ffprobeAvailable, ffmpegAvailable] = await Promise.all([
+      isCommandAvailable("ffprobe"),
+      isCommandAvailable("ffmpeg"),
+    ]);
+    videoToolsAvailable = ffprobeAvailable && ffmpegAvailable;
+    if (!videoToolsAvailable) {
+      const missingTools = [
+        !ffprobeAvailable && "ffprobe",
+        !ffmpegAvailable && "ffmpeg",
+      ].filter(Boolean);
+      console.warn(
+        `Warning: Video optimization was skipped because FFmpeg tools are unavailable (missing: ${missingTools.join(", ")}). Original videos will be preserved.`,
+      );
+    }
+  }
   const previousMissing = previousManifest.files.filter(
     (file) =>
       supportedExtensions.has(path.extname(file.path).toLowerCase()) &&
@@ -898,7 +920,12 @@ async function main() {
     const previous = previousByPath.get(relativePath);
     const renamedFrom = [...renamedPaths].find(([, newPath]) => newPath === relativePath)?.[0];
     const renameSource = renamedFrom ? previousByPath.get(renamedFrom) : null;
-    const file = await processMedia(filePath, previous, renameSource);
+    const file = await processMedia(
+      filePath,
+      previous,
+      renameSource,
+      videoToolsAvailable,
+    );
     if (file.reused) reusedCount += 1;
     else changedCount += 1;
     delete file.reused;
