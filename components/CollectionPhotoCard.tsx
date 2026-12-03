@@ -10,12 +10,10 @@ export default function CollectionPhotoCard({
   photos,
   title,
   index,
-  preloadCover,
 }: {
   photos: readonly LightboxPhoto[];
   title: string;
   index: string;
-  preloadCover: boolean;
 }) {
   const [coverIndex, setCoverIndex] = useState(0);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
@@ -101,9 +99,7 @@ export default function CollectionPhotoCard({
                 aria-hidden={photoIndex !== coverIndex}
                 fill
                 sizes="(max-width: 700px) 92vw, (max-width: 1050px) 45vw, 30vw"
-                {...(photoIndex === 0 && preloadCover
-                  ? { preload: true }
-                  : { loading: "lazy" as const })}
+                loading="lazy"
               />
             ))}
           </span>

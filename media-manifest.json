@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T19:38:07.957Z",
+  "updatedAt": "2026-12-03T21:52:46.835Z",
   "files": [
     {
       "path": "app/favicon.ico",
@@ -2659,6 +2659,31 @@
       "posterPath": null,
       "posterSize": null,
       "sha256": "55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc",
+      "frames": null
+    },
+    {
+      "path": "public/opengraph-image.png",
+      "format": "png",
+      "changeType": "unchanged",
+      "originalSize": 80751,
+      "optimizedSize": 20848,
+      "dimensions": {
+        "width": 1200,
+        "height": 630
+      },
+      "optimizedDimensions": {
+        "width": 1200,
+        "height": 630
+      },
+      "durationSeconds": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "optimizationStatus": "optimized",
+      "optimizationReason": null,
+      "outputPath": "public/media-optimized/opengraph-image.png.webp",
+      "posterPath": null,
+      "posterSize": null,
+      "sha256": "8d53e49ab5ac8be55a0c8f5561052bd52209fba48a856f079872359c0da8dbd3",
       "frames": null
     },
     {

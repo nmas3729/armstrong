@@ -3,13 +3,17 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
 import { siteContent } from "@/content/site";
 
 export default function Navbar() {
+  const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
   const menuToggleRef = useRef<HTMLButtonElement>(null);
 
   const closeMenu = useCallback(() => setMenuOpen(false), []);
+  const sectionHref = (section: string) =>
+    pathname === "/" ? `#${section}` : `/#${section}`;
 
   useEffect(() => {
     if (!menuOpen) {
@@ -69,16 +73,31 @@ export default function Navbar() {
           className={`nav-links${menuOpen ? " is-open" : ""}`}
           id="primary-links"
         >
-          <a className="nav-link" href="#collections" onClick={closeMenu}>
+          <a
+            className="nav-link"
+            href={sectionHref("collections")}
+            onClick={closeMenu}
+          >
             {siteContent.navigation.collection}
           </a>
-          <a className="nav-link" href="#story" onClick={closeMenu}>
+          <a
+            className="nav-link"
+            href={sectionHref("capabilities")}
+            onClick={closeMenu}
+          >
+            {siteContent.navigation.services}
+          </a>
+          <a className="nav-link" href={sectionHref("story")} onClick={closeMenu}>
             {siteContent.navigation.story}
           </a>
-          <a className="nav-link" href="#showcase" onClick={closeMenu}>
+          <a
+            className="nav-link"
+            href={sectionHref("showcase")}
+            onClick={closeMenu}
+          >
             {siteContent.navigation.showcase}
           </a>
-          <a className="nav-link" href="#contact" onClick={closeMenu}>
+          <a className="nav-link" href={sectionHref("contact")} onClick={closeMenu}>
             {siteContent.navigation.contact}
           </a>
           <a

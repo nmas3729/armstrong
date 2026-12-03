@@ -144,7 +144,7 @@ export default function PhotoLightbox({
             alt={selectedPhoto.alt}
             fill
             sizes="(max-width: 82rem) 100vw, 80rem"
-            priority
+            loading="eager"
           />
         </div>
         {showCounter && (

@@ -15,6 +15,8 @@ export const imageExtensions = new Set([
   ".bmp",
   ".heic",
   ".heif",
+  ".svg",
+  ".ico",
 ]);
 
 export const videoExtensions = new Set([
@@ -27,20 +29,16 @@ export const videoExtensions = new Set([
   ".mpeg",
   ".mpg",
   ".3gp",
-  ".mts",
   ".m2ts",
   ".wmv",
   ".flv",
   ".ogv",
-  ".ts",
   ".mxf",
 ]);
 
 export const supportedExtensions = new Set([
   ...imageExtensions,
   ...videoExtensions,
-  ".svg",
-  ".ico",
 ]);
 
 export function isMediaPath(filePath) {

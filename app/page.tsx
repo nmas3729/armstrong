@@ -1,9 +1,54 @@
+import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import CollectionPhotoCard from "@/components/CollectionPhotoCard";
 import Navbar from "@/components/Navbar";
 import OwnerMessage from "@/components/OwnerMessage";
 import ProductionPhotos from "@/components/ProductionPhotos";
 import { siteContent } from "@/content/site";
+import {
+  absoluteSiteUrl,
+  createPageMetadata,
+  serializeJsonLd,
+} from "@/lib/seo";
+
+export const metadata: Metadata = {
+  ...createPageMetadata({
+    title: "Custom Manufacturing & Branding",
+    description:
+      "Armstrong SVT provides bulk apparel, footwear, bags, blankets and textile manufacturing, with embroidery, dye-sublimation, DTF printing and product branding.",
+    path: "/",
+    keywords: [
+      "bulk clothing manufacturing",
+      "custom footwear",
+      "corporate and promotional bags",
+      "branded blankets and textiles",
+      "embroidery and DTF printing",
+    ],
+    imageAlt: "Armstrong SVT custom manufacturing and branding",
+  }),
+  title: { absolute: "Armstrong SVT | Custom Manufacturing & Branding" },
+};
+
+function getHomeStructuredData() {
+  const canonical = absoluteSiteUrl("/");
+  const websiteId = absoluteSiteUrl("/#website");
+  const organizationId = absoluteSiteUrl("/#organization");
+  if (!canonical || !websiteId || !organizationId) return null;
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${canonical}#webpage`,
+    url: canonical,
+    name: "Armstrong SVT | Custom Manufacturing & Branding",
+    description:
+      "Armstrong SVT provides bulk apparel, footwear, bags, blankets and textile manufacturing, with embroidery, dye-sublimation, DTF printing and product branding.",
+    isPartOf: { "@id": websiteId },
+    about: { "@id": organizationId },
+    inLanguage: "en-ZA",
+  };
+}
 
 function getVideoPoster(source: string) {
   const cleanSource = source.split(/[?#]/, 1)[0] ?? source;
@@ -18,6 +63,8 @@ function getVideoPoster(source: string) {
 }
 
 export default function Home() {
+  const structuredData = getHomeStructuredData();
+
   return (
     <div className="site-shell" id="top">
       <Navbar />
@@ -143,7 +190,6 @@ export default function Home() {
                   photos={siteContent.collection[category.photos]}
                   title={category.title}
                   index={category.index}
-                  preloadCover={category.photos === "footwearPhotos"}
                 />
               );
             })}
@@ -184,6 +230,7 @@ export default function Home() {
 
         <section
           className="content-section capabilities-section"
+          id="capabilities"
           aria-labelledby="capabilities-title"
         >
           <div className="section-heading">
@@ -205,12 +252,23 @@ export default function Home() {
                 <span className="capability-index" aria-hidden="true">
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <h3 className="capability-title">{capability.title}</h3>
+                <h3 className="capability-title">
+                  <Link href={`/services/${capability.slug}`}>
+                    {capability.title}
+                  </Link>
+                </h3>
                 <ul className="capability-details">
                   {capability.details.map((detail) => (
                     <li key={detail}>{detail}</li>
                   ))}
                 </ul>
+                <Link
+                  className="capability-service-link"
+                  href={`/services/${capability.slug}`}
+                >
+                  Explore {capability.title.toLowerCase()}
+                  <span aria-hidden="true">↗</span>
+                </Link>
               </article>
             ))}
           </div>
@@ -324,6 +382,14 @@ export default function Home() {
           </div>
         </section>
       </main>
+      {structuredData ? (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: serializeJsonLd(structuredData),
+          }}
+        />
+      ) : null}
 
       <footer className="site-footer">
         <div className="footer-company">

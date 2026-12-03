@@ -106,6 +106,28 @@ async function walk(directory, predicate = () => true) {
   return found;
 }
 
+async function walkGeneratedMedia(directory) {
+  try {
+    const entries = await fs.readdir(directory, { withFileTypes: true });
+    const found = [];
+    for (const entry of entries) {
+      const absolutePath = path.join(directory, entry.name);
+      if (entry.isDirectory()) {
+        found.push(...(await walkGeneratedMedia(absolutePath)));
+      } else if (
+        entry.isFile() &&
+        supportedExtensions.has(path.extname(absolutePath).toLowerCase())
+      ) {
+        found.push(absolutePath);
+      }
+    }
+    return found;
+  } catch (error) {
+    if (error.code === "ENOENT") return [];
+    throw error;
+  }
+}
+
 async function hashFile(filePath) {
   const hash = createHash("sha256");
   for await (const chunk of createReadStream(filePath)) hash.update(chunk);
@@ -671,7 +693,13 @@ function formatBytes(bytes) {
   return `${value.toFixed(2)} ${units[unitIndex]}`;
 }
 
-function printSummary(currentFiles, changedCount, reusedCount, referenceUpdates) {
+async function printSummary(
+  currentFiles,
+  changedCount,
+  reusedCount,
+  referenceUpdates,
+  includeGenerated = false,
+) {
   const images = currentFiles.filter(
     (file) => !videoExtensions.has(path.extname(file.path).toLowerCase()),
   );
@@ -715,6 +743,56 @@ function printSummary(currentFiles, changedCount, reusedCount, referenceUpdates)
   console.log(
     `Generated derivatives and posters: ${formatBytes(generatedTotal)}. Originals are retained, so this is not a reduction in repository/deployment disk usage.`,
   );
+  if (includeGenerated) {
+    const generatedPaths = await walkGeneratedMedia(generatedRoot);
+    const generatedImages = generatedPaths.filter(
+      (filePath) =>
+        !videoExtensions.has(path.extname(filePath).toLowerCase()),
+    );
+    const generatedVideos = generatedPaths.filter((filePath) =>
+      videoExtensions.has(path.extname(filePath).toLowerCase()),
+    );
+    const generatedBytes = await generatedPaths.reduce(
+      async (totalPromise, filePath) =>
+        (await totalPromise) + (await fs.stat(filePath)).size,
+      Promise.resolve(0),
+    );
+    console.log(
+      `Generated files currently on disk: ${generatedImages.length} images/posters, ${generatedVideos.length} videos (${formatBytes(generatedBytes)}).`,
+    );
+    console.log(
+      `Total discovered including generated files: ${images.length + generatedImages.length} images, ${videos.length + generatedVideos.length} videos.`,
+    );
+    const referencedGeneratedPaths = new Set(
+      currentFiles.flatMap((file) =>
+        [file.outputPath, file.posterPath].filter(Boolean),
+      ),
+    );
+    const orphanedGeneratedPaths = generatedPaths.filter(
+      (filePath) =>
+        !referencedGeneratedPaths.has(toProjectPath(filePath)),
+    );
+    console.log(
+      `Generated files not referenced by the manifest: ${orphanedGeneratedPaths.length}.`,
+    );
+    for (const filePath of orphanedGeneratedPaths) {
+      console.log(`- ${toProjectPath(filePath)}`);
+    }
+    const outputHashes = new Map();
+    for (const filePath of generatedPaths) {
+      const sha256 = await hashFile(filePath);
+      const matches = outputHashes.get(sha256) ?? [];
+      matches.push(toProjectPath(filePath));
+      outputHashes.set(sha256, matches);
+    }
+    const outputDuplicates = [...outputHashes.values()].filter(
+      (matches) => matches.length > 1,
+    );
+    console.log(`Exact duplicate generated groups: ${outputDuplicates.length}.`);
+    for (const matches of outputDuplicates) {
+      console.log(`- ${matches.join(" | ")}`);
+    }
+  }
   console.log(
     `Processed ${changedCount}; unchanged ${reusedCount}; source references updated ${referenceUpdates}.`,
   );
@@ -776,7 +854,7 @@ async function main() {
     const currentFiles = previousManifest.files.filter(
       (file) => !["missing", "renamed"].includes(file.optimizationStatus),
     );
-    printSummary(currentFiles, 0, currentFiles.length, 0);
+    await printSummary(currentFiles, 0, currentFiles.length, 0, true);
     return;
   }
 
@@ -786,9 +864,11 @@ async function main() {
   )).sort();
   const currentPaths = new Set(mediaPaths.map(toProjectPath));
   const selectedMediaPaths = mediaPaths.filter(isSelectedMedia);
-  const selectedPaths = new Set(selectedMediaPaths.map(toProjectPath));
   const previousMissing = previousManifest.files.filter(
-    (file) => isSelectedMedia(file.path) && !currentPaths.has(file.path),
+    (file) =>
+      supportedExtensions.has(path.extname(file.path).toLowerCase()) &&
+      isSelectedMedia(file.path) &&
+      !currentPaths.has(file.path),
   );
   const previousByHash = new Map();
   for (const previous of previousMissing.filter(
@@ -840,11 +920,13 @@ async function main() {
     };
   });
   const retainedFiles = previousManifest.files.filter(
-    (file) => !isSelectedMedia(file.path),
+    (file) =>
+      supportedExtensions.has(path.extname(file.path).toLowerCase()) &&
+      !isSelectedMedia(file.path),
   );
   const allCurrentFiles = [...currentFiles, ...retainedFiles];
   const referenceUpdates = await updateReferences(
-    allCurrentFiles,
+    currentFiles,
     previousByPath,
     renamedPaths,
   );
@@ -861,7 +943,7 @@ async function main() {
     files: manifestFiles,
   };
   await fs.writeFile(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`);
-  printSummary(currentFiles, changedCount, reusedCount, referenceUpdates);
+  await printSummary(currentFiles, changedCount, reusedCount, referenceUpdates);
   if (currentFiles.some((file) =>
     ["failed", "unreadable"].includes(file.optimizationStatus)
   )) {

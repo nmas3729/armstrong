@@ -15,7 +15,6 @@ export default function FootwearCollectionCard({
       photos={photos}
       title="Footwear"
       index="01"
-      preloadCover
     />
   );
 }

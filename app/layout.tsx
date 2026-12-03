@@ -4,6 +4,13 @@ import Script from "next/script";
 import CursorGlow from "@/components/CursorGlow";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import { siteContent } from "@/content/site";
+import {
+  absoluteSiteUrl,
+  getSiteStructuredData,
+  robotsMetadata,
+  serializeJsonLd,
+  siteOrigin,
+} from "@/lib/seo";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -16,37 +23,52 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const siteTitle = `${siteContent.brandName} | Manufacturing & Branding`;
+const siteTitle = "Armstrong SVT | Custom Manufacturing & Branding";
 const siteDescription =
-  "Armstrong SVT (Pty) Ltd is your manufacturing and branding partner for apparel, footwear, bags, blankets, textiles and production.";
-const organizationJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  name: siteContent.brandName,
-  legalName: siteContent.brandName,
-  description: siteDescription,
-  slogan: siteContent.tagline,
-  identifier: {
-    "@type": "PropertyValue",
-    name: "Company registration number",
-    value: siteContent.companyRegistrationNumber,
-  },
-  sameAs: [siteContent.facebookUrl],
-};
+  "Armstrong SVT provides bulk apparel, footwear, bags, blankets and textile manufacturing, with embroidery, dye-sublimation, DTF printing and product branding.";
+const homeCanonical = absoluteSiteUrl("/");
+const socialImage = absoluteSiteUrl("/media-optimized/opengraph-image.png.webp");
 
 export const metadata: Metadata = {
-  title: siteTitle,
+  metadataBase: siteOrigin ?? undefined,
+  title: {
+    default: siteTitle,
+    template: "%s | Armstrong SVT",
+  },
   description: siteDescription,
+  robots: robotsMetadata,
+  ...(process.env.GOOGLE_SITE_VERIFICATION
+    ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } }
+    : {}),
   openGraph: {
     type: "website",
     title: siteTitle,
     description: siteDescription,
     siteName: siteContent.brandName,
+    locale: "en_ZA",
+    ...(homeCanonical
+      ? { url: homeCanonical }
+      : {}),
+    ...(socialImage
+      ? {
+          images: [
+            {
+              url: socialImage,
+              width: 1200,
+              height: 630,
+              alt: "Armstrong SVT custom manufacturing and branding",
+            },
+          ],
+        }
+      : {}),
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: siteTitle,
     description: siteDescription,
+    ...(socialImage
+      ? { images: [socialImage] }
+      : {}),
   },
 };
 
@@ -57,7 +79,7 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
-      lang="en"
+      lang="en-ZA"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
@@ -75,7 +97,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(organizationJsonLd).replace(/</g, "\\u003c"),
+            __html: serializeJsonLd(getSiteStructuredData()),
           }}
         />
         <CursorGlow />

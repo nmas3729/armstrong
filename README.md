@@ -22,9 +22,9 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 ## Media optimisation
 
-Run `npm run media:optimise` to scan supported image and video files, optimise new or changed files, update `media-manifest.json`, and report size savings and files above 50 MB or 100 MB. SHA-256 comparisons detect modified/replaced files, and unique content hashes identify renamed files. Use `npm run media:optimise -- --full` to force a full rescan and re-optimisation.
+Run `npm run optimize-images`, `npm run optimize-videos`, or `npm run optimize-media` to process media. `npm run check-new-media` scans for newly added or modified files, updates `media-manifest.json`, and optimises them. SHA-256 comparisons avoid reprocessing unchanged files and identify unique renamed files. Use `npm run media-report` to report the most recent scan, including saved size, files that were not optimised, and exact duplicates. `npm run media:optimise -- --full` forces a full rescan and re-optimisation.
 
-The workflow preserves source media and writes generated WebP, H.264 MP4, and video poster files to the ignored `public/media-optimized/` folder. `npm run dev` and `npm run build` run it automatically. Application references are switched only to smaller generated files. The manifest is tracked; generated files are not. FFmpeg and ffprobe must be installed for video optimisation.
+The workflow preserves source media and writes generated WebP, H.264 MP4, and video poster files to the ignored `public/media-optimized/` folder. It detects common raster and video formats recursively, skips SVG conversion, and preserves animated images where supported. `npm run dev` performs an initial scan and watches for new or changed media while Next.js is running; `npm run build` scans before building. Application references are switched only to smaller generated files. The manifest is tracked; generated files are not. FFmpeg and ffprobe must be installed for video optimisation.
 
 ## Learn More
 

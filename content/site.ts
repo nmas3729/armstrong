@@ -6,7 +6,8 @@ export const siteContent = {
   production: {
     eyebrow: "Manufacturing",
     title: "From start to finish",
-    introduction: "Selected images and a printing clip.",
+    introduction:
+      "A look at custom bag and footwear finishing, plus dye-sublimation printing in production.",
     photoGroups: [
       {
         title: "Bags — Before",
@@ -115,15 +116,10 @@ export const siteContent = {
     label: "WhatsApp",
     accessibleName: "Contact Armstrong SVT (Pty) Ltd on WhatsApp",
   },
-  preLaunchReview: {
-    mediaPermissions:
-      "Permission to show the people, and the SAMWU, Shosholoza, SATAWU and Nike marks, in the site's photos and videos was confirmed by the site owner. Date: [to be filled in]. Keep written confirmation on file.",
-    newMediaPermissions:
-      "Any new photo or video needs permission before it is added.",
-  },
   navigation: {
     home: "Home",
     collection: "The collection",
+    services: "Services",
     story: "Our story",
     showcase: "Photo stories",
     contact: "Contact",
@@ -142,18 +138,19 @@ export const siteContent = {
   collection: {
     eyebrow: "A considered selection",
     title: "The collection",
-    introduction: "Footwear, bags and dye sublimation.",
+    introduction:
+      "Explore examples of customised footwear, bags and dye-sublimation products from the Armstrong SVT collection.",
     bagPhotos: [
-      { src: "/media-optimized/images/bags/bag.jpg.webp", alt: "Bag photo 1", width: 1024, height: 937 },
-      { src: "/media-optimized/images/bags/story-1.jpeg.webp", alt: "Bag photo 2", width: 1368, height: 899 },
-      { src: "/media-optimized/images/bags/WhatsApp%20Image%202026-11-09%20at%2018.13.08.jpeg.webp", alt: "Bag photo 3", width: 963, height: 1280 },
-      { src: "/media-optimized/images/bags/WhatsApp%20Image%202026-11-09%20at%2018.13.09.jpeg.webp", alt: "Bag photo 4", width: 1280, height: 963 },
-      { src: "/media-optimized/images/bags/WhatsApp%20Image%202026-11-09%20at%2018.13.11.jpeg.webp", alt: "Bag photo 5", width: 1280, height: 963 },
-      { src: "/media-optimized/images/bags/WhatsApp%20Image%202026-11-09%20at%2018.13.12%20(1).jpeg.webp", alt: "Bag photo 6", width: 963, height: 1280 },
-      { src: "/media-optimized/images/bags/WhatsApp%20Image%202026-11-09%20at%2018.13.12.jpeg.webp", alt: "Bag photo 7", width: 963, height: 1280 },
-      { src: "/media-optimized/images/bags/WhatsApp%20Image%202026-11-09%20at%2018.13.29%20(1).jpeg.webp", alt: "Bag photo 8", width: 963, height: 1280 },
-      { src: "/media-optimized/images/bags/WhatsApp%20Image%202026-11-09%20at%2018.13.29%20(2).jpeg.webp", alt: "Bag photo 9", width: 963, height: 1280 },
-      { src: "/media-optimized/images/bags/WhatsApp%20Image%202026-11-09%20at%2018.13.29.jpeg.webp", alt: "Bag photo 10", width: 963, height: 1280 },
+      { src: "/media-optimized/images/bags/bag.jpg.webp", alt: "Red, black and yellow custom shoulder bag with a logo panel", width: 1024, height: 937 },
+      { src: "/media-optimized/images/bags/story-1.jpeg.webp", alt: "Two small custom shoulder bags in red, black and yellow", width: 1368, height: 899 },
+      { src: "/media-optimized/images/bags/WhatsApp%20Image%202026-11-09%20at%2018.13.08.jpeg.webp", alt: "Small branded shoulder bag displayed on custom-printed fabric", width: 963, height: 1280 },
+      { src: "/media-optimized/images/bags/WhatsApp%20Image%202026-11-09%20at%2018.13.09.jpeg.webp", alt: "Custom-printed fabric and a matching branded bag", width: 1280, height: 963 },
+      { src: "/media-optimized/images/bags/WhatsApp%20Image%202026-11-09%20at%2018.13.11.jpeg.webp", alt: "Close-up of a printed textile with a small branded bag", width: 1280, height: 963 },
+      { src: "/media-optimized/images/bags/WhatsApp%20Image%202026-11-09%20at%2018.13.12%20(1).jpeg.webp", alt: "Open custom bag showing its interior beside printed fabric", width: 963, height: 1280 },
+      { src: "/media-optimized/images/bags/WhatsApp%20Image%202026-11-09%20at%2018.13.12.jpeg.webp", alt: "Open black and yellow custom bag on branded fabric", width: 963, height: 1280 },
+      { src: "/media-optimized/images/bags/WhatsApp%20Image%202026-11-09%20at%2018.13.29%20(1).jpeg.webp", alt: "Small red, black and yellow shoulder bag on printed fabric", width: 963, height: 1280 },
+      { src: "/media-optimized/images/bags/WhatsApp%20Image%202026-11-09%20at%2018.13.29%20(2).jpeg.webp", alt: "Custom-printed textile and branded shoulder bag displayed together", width: 963, height: 1280 },
+      { src: "/media-optimized/images/bags/WhatsApp%20Image%202026-11-09%20at%2018.13.29.jpeg.webp", alt: "Black, red and yellow shoulder bag against custom-printed fabric", width: 963, height: 1280 },
       {
         src: "/media-optimized/images/bags-after/WhatsApp%20Image%202026-11-14%20at%2018.01.53.jpeg.webp",
         alt: "Custom-branded blankets and bag",
@@ -168,38 +165,38 @@ export const siteContent = {
       },
     ],
     dyeSublimationPhotos: [
-      { src: "/images/dye-sublimation/team.jpg", alt: "Dye sublimation apparel photo 1", width: 960, height: 1280 },
-      { src: "/images/dye-sublimation/WhatsApp%20Image%202026-11-10%20at%2009.50.24%20(1).jpeg", alt: "Dye sublimation apparel photo 2", width: 960, height: 1280 },
-      { src: "/images/dye-sublimation/WhatsApp%20Image%202026-11-10%20at%2009.50.24.jpeg", alt: "Dye sublimation apparel photo 3", width: 960, height: 1280 },
-      { src: "/images/dye-sublimation/WhatsApp%20Image%202026-11-10%20at%2009.50.25.jpeg", alt: "Dye sublimation apparel photo 4", width: 960, height: 1280 },
-      { src: "/images/dye-sublimation/WhatsApp%20Image%202026-11-10%20at%2009.50.25%20(1).jpeg", alt: "Dye sublimation apparel photo 5", width: 960, height: 1280 },
-      { src: "/images/dye-sublimation/WhatsApp%20Image%202026-11-10%20at%2009.50.26.jpeg", alt: "Dye sublimation apparel photo 6", width: 960, height: 1280 },
-      { src: "/media-optimized/images/dye-sublimation/WhatsApp%20Image%202026-11-20%20at%2019.53.24%20(1).jpeg.webp", alt: "Dye sublimation apparel photo 7", width: 899, height: 1599 },
-      { src: "/media-optimized/images/dye-sublimation/WhatsApp%20Image%202026-11-20%20at%2019.53.24%20(2).jpeg.webp", alt: "Dye sublimation apparel photo 8", width: 1198, height: 1600 },
-      { src: "/media-optimized/images/dye-sublimation/WhatsApp%20Image%202026-11-20%20at%2019.53.24%20(3).jpeg.webp", alt: "Dye sublimation apparel photo 9", width: 1067, height: 1600 },
-      { src: "/media-optimized/images/dye-sublimation/WhatsApp%20Image%202026-11-20%20at%2019.53.24.jpeg.webp", alt: "Dye sublimation apparel photo 10", width: 899, height: 1599 },
-      { src: "/media-optimized/images/dye-sublimation/WhatsApp%20Image%202026-11-20%20at%2019.53.25.jpeg.webp", alt: "Dye sublimation apparel photo 11", width: 1198, height: 1600 },
+      { src: "/images/dye-sublimation/team.jpg", alt: "Group wearing branded sportswear outdoors at an event", width: 960, height: 1280 },
+      { src: "/images/dye-sublimation/WhatsApp%20Image%202026-11-10%20at%2009.50.24%20(1).jpeg", alt: "Team members in branded clothing at an outdoor gathering", width: 960, height: 1280 },
+      { src: "/images/dye-sublimation/WhatsApp%20Image%202026-11-10%20at%2009.50.24.jpeg", alt: "Group of people wearing sportswear beside a tree", width: 960, height: 1280 },
+      { src: "/images/dye-sublimation/WhatsApp%20Image%202026-11-10%20at%2009.50.25.jpeg", alt: "People in branded sportswear posing together outdoors", width: 960, height: 1280 },
+      { src: "/images/dye-sublimation/WhatsApp%20Image%202026-11-10%20at%2009.50.25%20(1).jpeg", alt: "Group in team apparel at an outdoor event", width: 960, height: 1280 },
+      { src: "/images/dye-sublimation/WhatsApp%20Image%202026-11-10%20at%2009.50.26.jpeg", alt: "Team wearing matching sports apparel outdoors", width: 960, height: 1280 },
+      { src: "/media-optimized/images/dye-sublimation/WhatsApp%20Image%202026-11-20%20at%2019.53.24%20(1).jpeg.webp", alt: "Custom-printed garments arranged on a production worktable", width: 899, height: 1599 },
+      { src: "/media-optimized/images/dye-sublimation/WhatsApp%20Image%202026-11-20%20at%2019.53.24%20(2).jpeg.webp", alt: "Printed fabric panel with sports graphics and a portrait", width: 1198, height: 1600 },
+      { src: "/media-optimized/images/dye-sublimation/WhatsApp%20Image%202026-11-20%20at%2019.53.24%20(3).jpeg.webp", alt: "Operator working with a branded black garment at a press", width: 1067, height: 1600 },
+      { src: "/media-optimized/images/dye-sublimation/WhatsApp%20Image%202026-11-20%20at%2019.53.24.jpeg.webp", alt: "Textile operator at a production machine and worktable", width: 899, height: 1599 },
+      { src: "/media-optimized/images/dye-sublimation/WhatsApp%20Image%202026-11-20%20at%2019.53.25.jpeg.webp", alt: "Printed textile being prepared on a production table", width: 1198, height: 1600 },
     ],
     footwearPhotos: [
-      { src: "/images/footwear/01.jpeg", alt: "Footwear photo 1", width: 800, height: 600 },
-      { src: "/media-optimized/images/footwear/02.jpeg.webp", alt: "Footwear photo 2", width: 1280, height: 960 },
-      { src: "/images/footwear/03.jpeg", alt: "Footwear photo 3", width: 1280, height: 960 },
-      { src: "/media-optimized/images/footwear/04.jpeg.webp", alt: "Footwear photo 4", width: 1280, height: 960 },
-      { src: "/media-optimized/images/footwear/05.jpeg.webp", alt: "Footwear photo 5", width: 1280, height: 960 },
-      { src: "/images/footwear/06.jpeg", alt: "Footwear photo 6", width: 1280, height: 960 },
-      { src: "/media-optimized/images/footwear/07.jpeg.webp", alt: "Footwear photo 7", width: 960, height: 1280 },
-      { src: "/media-optimized/images/footwear/08.jpeg.webp", alt: "Footwear photo 8", width: 960, height: 960 },
-      { src: "/images/footwear/09.jpeg", alt: "Footwear photo 9", width: 2048, height: 1365 },
-      { src: "/images/footwear/10.jpeg", alt: "Footwear photo 10", width: 712, height: 474 },
-      { src: "/media-optimized/images/footwear/11.jpeg.webp", alt: "Footwear photo 11", width: 2048, height: 1365 },
-      { src: "/images/footwear/12.jpeg", alt: "Footwear photo 12", width: 1080, height: 720 },
-      { src: "/images/footwear/13.jpeg", alt: "Footwear photo 13", width: 1080, height: 720 },
-      { src: "/images/footwear/14.jpeg", alt: "Footwear photo 14", width: 720, height: 720 },
-      { src: "/images/footwear/15.jpeg", alt: "Footwear photo 15", width: 1080, height: 720 },
-      { src: "/images/footwear/16.jpeg", alt: "Footwear photo 16", width: 1086, height: 724 },
-      { src: "/media-optimized/images/footwear/17.jpeg.webp", alt: "Footwear photo 17", width: 1600, height: 1204 },
-      { src: "/media-optimized/images/footwear/sneakers.jpg.webp", alt: "Footwear photo 18", width: 1305, height: 988 },
-      { src: "/media-optimized/images/footwear/WhatsApp%20Image%202026-11-09%20at%2010.36.47.jpeg.webp", alt: "Footwear photo 19", width: 1536, height: 1024 },
+      { src: "/images/footwear/01.jpeg", alt: "Blue high-top sneaker with multicolour patterned panels", width: 800, height: 600 },
+      { src: "/media-optimized/images/footwear/02.jpeg.webp", alt: "Side view of a blue high-top sneaker with printed detailing", width: 1280, height: 960 },
+      { src: "/images/footwear/03.jpeg", alt: "Blue custom high-top shoe displayed by a window", width: 1280, height: 960 },
+      { src: "/media-optimized/images/footwear/04.jpeg.webp", alt: "Close-up of a blue patterned high-top sneaker", width: 1280, height: 960 },
+      { src: "/media-optimized/images/footwear/05.jpeg.webp", alt: "Blue high-top sneaker with contrasting printed panels", width: 1280, height: 960 },
+      { src: "/images/footwear/06.jpeg", alt: "Blue custom sneaker viewed from above", width: 1280, height: 960 },
+      { src: "/media-optimized/images/footwear/07.jpeg.webp", alt: "Top view of a blue high-top shoe with patterned laces", width: 960, height: 1280 },
+      { src: "/media-optimized/images/footwear/08.jpeg.webp", alt: "Multiple views of a blue custom high-top sneaker", width: 960, height: 960 },
+      { src: "/images/footwear/09.jpeg", alt: "Pair of tan high-top shoes with contrasting laces", width: 2048, height: 1365 },
+      { src: "/images/footwear/10.jpeg", alt: "Tan high-top sneaker displayed against a light background", width: 712, height: 474 },
+      { src: "/media-optimized/images/footwear/11.jpeg.webp", alt: "Tan high-top shoe with custom artwork on the side", width: 2048, height: 1365 },
+      { src: "/images/footwear/12.jpeg", alt: "Side view of a tan custom high-top sneaker", width: 1080, height: 720 },
+      { src: "/images/footwear/13.jpeg", alt: "Tan high-top shoe shown from the side", width: 1080, height: 720 },
+      { src: "/images/footwear/14.jpeg", alt: "Tan sneaker viewed from above", width: 720, height: 720 },
+      { src: "/images/footwear/15.jpeg", alt: "Pair of pink and black custom sneakers outdoors", width: 1080, height: 720 },
+      { src: "/images/footwear/16.jpeg", alt: "Several pink and black sneakers displayed together", width: 1086, height: 724 },
+      { src: "/media-optimized/images/footwear/17.jpeg.webp", alt: "Red, yellow and black custom sandals arranged together", width: 1600, height: 1204 },
+      { src: "/media-optimized/images/footwear/sneakers.jpg.webp", alt: "Red, black and white high-top sneaker with colour-block panels", width: 1305, height: 988 },
+      { src: "/media-optimized/images/footwear/WhatsApp%20Image%202026-11-09%20at%2010.36.47.jpeg.webp", alt: "Black and orange custom sneaker shown from the side", width: 1536, height: 1024 },
       {
         src: "/media-optimized/images/footwear/WhatsApp%20Image%202026-11-11%20at%2017.31.55.jpeg.webp",
         alt: "Pair of finished black, red and yellow custom shoes",
@@ -254,10 +251,11 @@ export const siteContent = {
     eyebrow: "What we do",
     title: "Manufacturing capabilities",
     introduction:
-      "A range of manufacturing, branding and customised production services.",
+      "Bulk apparel, footwear, leather products, bags, blankets and textiles, with embroidery, printing and product branding.",
     items: [
       {
         title: "Bulk clothing and apparel",
+        slug: "bulk-clothing-apparel",
         details: [
           "Orders of 1,000 units and above",
           "Jackets, golf shirts and T-shirts",
@@ -268,6 +266,7 @@ export const siteContent = {
       },
       {
         title: "Leather products and footwear",
+        slug: "footwear-leather-products",
         details: [
           "Corporate and casual shoes",
           "Leather bags and accessories",
@@ -277,6 +276,7 @@ export const siteContent = {
       },
       {
         title: "Bags",
+        slug: "custom-bags",
         details: [
           "School, church and sling bags",
           "Travel and cooler bags",
@@ -285,6 +285,7 @@ export const siteContent = {
       },
       {
         title: "Blankets and textiles",
+        slug: "blankets-textiles",
         details: [
           "Branded and customised blankets",
           "Single-sided and double-sided blankets",
@@ -293,6 +294,7 @@ export const siteContent = {
       },
       {
         title: "Branding and production",
+        slug: "branding-printing",
         details: [
           "Garment manufacturing and leather custom design",
           "Embroidery and dye sublimation printing",
@@ -305,8 +307,9 @@ export const siteContent = {
   },
   showcase: {
     eyebrow: "Details, in focus",
-    title: "Photo stories",
-    introduction: "Recent work from the workshop.",
+    title: "Custom product photo stories",
+    introduction:
+      "Examples of branded merchandise, footwear and textile products from the workshop.",
     images: [
       {
         image: "/media-optimized/images/photo-stories/WhatsApp%20Image%202026-11-11%20at%2015.41.24.jpeg.webp",
