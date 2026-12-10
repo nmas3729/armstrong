@@ -27,7 +27,7 @@ const siteTitle = "Armstrong SVT | Custom Manufacturing & Branding";
 const siteDescription =
   "Armstrong SVT provides bulk apparel, footwear, bags, blankets and textile manufacturing, with embroidery, dye-sublimation, DTF printing and product branding.";
 const homeCanonical = absoluteSiteUrl("/");
-const socialImage = absoluteSiteUrl("/media-optimized/opengraph-image.png.webp");
+const socialImage = absoluteSiteUrl("/opengraph-image.png");
 
 export const metadata: Metadata = {
   metadataBase: siteOrigin ?? undefined,
@@ -37,6 +37,9 @@ export const metadata: Metadata = {
   },
   description: siteDescription,
   robots: robotsMetadata,
+  ...(homeCanonical
+    ? { alternates: { canonical: homeCanonical } }
+    : {}),
   ...(process.env.GOOGLE_SITE_VERIFICATION
     ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } }
     : {}),

@@ -604,32 +604,25 @@ async function processMedia(filePath, previous, renameSource, videoToolsAvailabl
 
 async function updateReferences(currentFiles, previousByPath, renamedPaths) {
   const replacements = new Map();
-  const optimizedUrls = new Set();
   const currentByPath = new Map(currentFiles.map((file) => [file.path, file]));
 
   for (const file of currentFiles) {
     const sourceUrl = toPublicUrl(file.path);
-    const outputUrl = file.outputPath
-      ? toPublicUrl(file.outputPath)
-      : sourceUrl;
-    replacements.set(sourceUrl, outputUrl);
-    replacements.set(decodeURI(sourceUrl), outputUrl);
-    if (file.outputPath) optimizedUrls.add(outputUrl);
+    replacements.set(sourceUrl, sourceUrl);
+    replacements.set(decodeURI(sourceUrl), sourceUrl);
 
     const previousOutput = previousByPath.get(file.path)?.outputPath;
     if (previousOutput) {
       const previousOutputUrl = toPublicUrl(previousOutput);
-      replacements.set(previousOutputUrl, outputUrl);
-      replacements.set(decodeURI(previousOutputUrl), outputUrl);
+      replacements.set(previousOutputUrl, sourceUrl);
+      replacements.set(decodeURI(previousOutputUrl), sourceUrl);
     }
   }
 
   for (const [oldPath, newPath] of renamedPaths) {
     const renamedFile = currentByPath.get(newPath);
     if (!renamedFile) continue;
-    const newUrl = renamedFile.outputPath
-      ? toPublicUrl(renamedFile.outputPath)
-      : toPublicUrl(newPath);
+    const newUrl = toPublicUrl(newPath);
     replacements.set(toPublicUrl(oldPath), newUrl);
     replacements.set(decodeURI(toPublicUrl(oldPath)), newUrl);
     const oldOutput = previousByPath.get(oldPath)?.outputPath;
@@ -664,13 +657,6 @@ async function updateReferences(currentFiles, previousByPath, renamedPaths) {
       if (replacement && replacement !== value) {
         updatedReferences += 1;
         return `${quote}${replacement}${quote}`;
-      }
-      if (value.startsWith("/media-optimized/")) {
-        const canonicalUrl = [...optimizedUrls].find((url) => value.includes(url));
-        if (canonicalUrl && canonicalUrl !== value) {
-          updatedReferences += 1;
-          return `${quote}${canonicalUrl}${quote}`;
-        }
       }
       return literal;
     });

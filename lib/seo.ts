@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { siteContent } from "@/content/site";
 
 function readSiteOrigin(): URL | null {
-  const configuredOrigin = process.env.SITE_URL?.trim();
-  if (!configuredOrigin) return null;
+  const configuredOrigin =
+    process.env.SITE_URL?.trim() || "https://armstrongsvt.co.za";
 
   const url = new URL(configuredOrigin);
   const isLocalHttp =

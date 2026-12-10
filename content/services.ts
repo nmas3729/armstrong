@@ -39,7 +39,7 @@ export const servicePages: ServicePageContent[] = [
       "bulk jackets and knitwear",
     ],
     image: {
-      src: "/media-optimized/images/photo-stories/WhatsApp%20Image%202026-11-09%20at%2010.36.24.jpeg.webp",
+      src: "/images/photo-stories/WhatsApp%20Image%202026-11-09%20at%2010.36.24.jpeg",
       alt: "Person wearing an Armstrong SVT branded knit shirt",
       width: 960,
       height: 1280,
@@ -68,7 +68,7 @@ export const servicePages: ServicePageContent[] = [
       "leather bags and accessories",
     ],
     image: {
-      src: "/media-optimized/images/footwear/sneakers.jpg.webp",
+      src: "/images/footwear/sneakers.jpg",
       alt: "Pink and black custom sneakers arranged together",
       width: 1305,
       height: 988,
@@ -97,7 +97,7 @@ export const servicePages: ServicePageContent[] = [
       "custom bag manufacturing",
     ],
     image: {
-      src: "/media-optimized/images/bags/bag.jpg.webp",
+      src: "/images/bags/bag.jpg",
       alt: "Custom bag from the Armstrong SVT product collection",
       width: 1024,
       height: 937,
@@ -126,10 +126,10 @@ export const servicePages: ServicePageContent[] = [
       "blanket manufacturing",
     ],
     image: {
-      src: "/media-optimized/images/bags-after/WhatsApp%20Image%202026-11-14%20at%2018.01.53%20(1).jpeg.webp",
-      alt: "Stack of custom-branded blankets and a bag ready for delivery",
-      width: 1536,
-      height: 1536,
+      src: "/images/bags-after/WhatsApp%20Image%202026-12-07%20at%2018.12.53.jpeg",
+      alt: "Latest custom-branded blankets and a bag ready for delivery",
+      width: 1280,
+      height: 1280,
     },
     relatedSlugs: ["branding-printing", "custom-bags", "bulk-clothing-apparel"],
   },
@@ -156,7 +156,7 @@ export const servicePages: ServicePageContent[] = [
       "promotional product branding",
     ],
     image: {
-      src: "/media-optimized/images/photo-stories/WhatsApp%20Image%202026-11-11%20at%2015.41.43.jpeg.webp",
+      src: "/images/photo-stories/WhatsApp%20Image%202026-11-11%20at%2015.41.43.jpeg",
       alt: "Printed textile and branded bag beside a production printer",
       width: 963,
       height: 1280,

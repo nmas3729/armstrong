@@ -42,7 +42,7 @@ export default function Navbar() {
         >
           <Image
             className="site-brand-logo"
-            src="/media-optimized/images/logo.jpg.webp"
+            src="/images/logo.jpg"
             alt=""
             width={48}
             height={48}

@@ -30,17 +30,16 @@ Configure these values in the production build and runtime environment:
 
 | Variable | Required | Purpose |
 | --- | --- | --- |
-| `SITE_URL` | Yes for indexing | The public HTTPS origin only, e.g. `https://www.example.co.za` (no path or query). Enables canonicals, `metadataBase`, absolute schema IDs, social image URLs, and sitemap entries. |
+| `SITE_URL` | Optional override | The public HTTPS origin only, e.g. `https://armstrongsvt.co.za` (no path or query). Defaults to the Armstrong SVT canonical domain and enables canonicals, `metadataBase`, absolute schema IDs, social image URLs, and sitemap entries. |
 | `ROBOTS_NOINDEX` | Optional | Set to `true` for non-production environments that must not be indexed. |
 | `GOOGLE_SITE_VERIFICATION` | Optional | The token value for Search Console's HTML-tag verification (not the whole `<meta>` tag). |
 
-Without `SITE_URL`, the site emits `noindex,follow`, omits absolute canonical
-and social URLs, and returns an empty sitemap. The same `noindex` behavior
-applies in development, on Vercel Preview deployments, and when
-`ROBOTS_NOINDEX=true`. Crawling is not disallowed in `robots.txt`, so a crawler
-can read the `noindex` directive. Configure `SITE_URL` before building the
-production site; generated metadata and sitemap output depend on the build
-environment.
+The site defaults to `https://armstrongsvt.co.za`. `SITE_URL` can override
+that origin for a separate deployment, but it must match the final canonical
+host. Development, Vercel Preview deployments, and builds with
+`ROBOTS_NOINDEX=true` emit `noindex,follow`; production builds emit indexable
+metadata and a populated sitemap. Crawling is not disallowed in `robots.txt`,
+so a crawler can read the `noindex` directive.
 
 `SITE_URL` must match the final canonical host and use HTTPS. The application
 currently uses the default no-trailing-slash route convention. Canonical URLs
@@ -64,7 +63,7 @@ exclude query parameters.
 
 ## Remaining launch checks
 
-1. Set and verify `SITE_URL`, then build and deploy.
+1. Verify the canonical domain and build the production site.
 2. Confirm canonical tags, `noindex` removal, sitemap, robots, and JSON-LD on
    the live domain.
 3. Configure Search Console and submit `/sitemap.xml`.

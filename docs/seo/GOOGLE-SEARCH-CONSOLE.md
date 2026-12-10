@@ -1,15 +1,13 @@
 # Google Search Console setup
 
-Search Console cannot be fully connected until the final production domain is
-known and verified.
+The canonical production domain is `https://armstrongsvt.co.za`.
 
 ## 1. Configure the production origin
 
-Set `SITE_URL` in the production build and runtime environment to the canonical
-HTTPS origin, for example `https://www.example.co.za`. Do not include a path,
-query string, credentials, or trailing route. Rebuild and deploy with this
-value. Until then, the application deliberately sends `noindex,follow` and
-does not publish absolute sitemap URLs.
+The application defaults to `https://armstrongsvt.co.za`. If a separate
+deployment needs another origin, set `SITE_URL` to that canonical HTTPS origin
+without a path, query string, credentials, or trailing route. Rebuild and
+deploy after changing it.
 
 Do not use a preview URL as the production origin. Vercel Preview deployments
 are set to `noindex`; use `ROBOTS_NOINDEX=true` for other staging deployments.
@@ -32,20 +30,19 @@ not require `GOOGLE_SITE_VERIFICATION`.
 
 After deployment, check these live URLs:
 
-- `https://<canonical-host>/robots.txt` should allow public pages and include
-  `https://<canonical-host>/sitemap.xml`.
-- `https://<canonical-host>/sitemap.xml` should list the homepage and the five
-  public service pages using the configured canonical host.
+- `https://armstrongsvt.co.za/robots.txt` should allow public pages and include
+  `https://armstrongsvt.co.za/sitemap.xml`.
+- `https://armstrongsvt.co.za/sitemap.xml` should list the homepage and the five
+  public service pages using the canonical host.
 - View the homepage and each service page source. Confirm each has a unique
   title and description, a self-referencing canonical, Open Graph/Twitter
   metadata, and an `index,follow` directive.
-- Confirm each page's canonical hostname matches `SITE_URL`; test URLs with
-  query parameters to ensure they do not become separate canonical pages.
+- Confirm each page's canonical hostname is `armstrongsvt.co.za`; test URLs
+  with query parameters to ensure they do not become separate canonical pages.
 - Confirm a nonexistent path returns the branded 404 and is not indexable.
 
-If a page still has `noindex`, check that the production build has a valid
-`SITE_URL`, is not a Vercel Preview deployment, and does not have
-`ROBOTS_NOINDEX=true`.
+If a page still has `noindex`, check that the production build is not a Vercel
+Preview deployment and does not have `ROBOTS_NOINDEX=true`.
 
 ## 4. Submit the sitemap
 
