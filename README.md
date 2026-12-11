@@ -26,6 +26,8 @@ Run `npm run optimize-images`, `npm run optimize-videos`, or `npm run optimize-m
 
 The workflow preserves source media and writes generated WebP, H.264 MP4, and video poster files to the ignored `public/media-optimized/` folder. It detects common raster and video formats recursively, skips SVG conversion, and preserves animated images where supported. `npm run dev` performs an initial scan and watches for new or changed media while Next.js is running; `npm run build` scans before building. Application references are switched only to smaller generated files. The manifest is tracked; generated files are not. FFmpeg and ffprobe must be installed for video optimisation.
 
+Pre-sized video thumbnails and a generic thumbnail fallback are tracked in `public/video-posters/`. Keeping these deployment-critical images outside `public/media-optimized/` allows production deployments to serve video thumbnails even when FFmpeg is unavailable.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

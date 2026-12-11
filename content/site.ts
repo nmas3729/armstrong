@@ -112,6 +112,7 @@ export const siteContent = {
       description:
         "Our Graphic Designer carefully inspecting the client's design on the dye-sublimation paper, ensuring every detail is perfect before production.",
       source: "/videos/blanket-before/blanket1.mp4",
+      poster: "/video-posters/printing.webp",
     },
   },
   whatsapp: {
@@ -628,62 +629,77 @@ export const siteContent = {
     items: [
       {
         source: "/videos/WhatsApp%20Video%202026-11-07%20at%2021.25.15.mp4",
+        poster: "/video-posters/video-01.webp",
         label: "Video 01",
       },
       {
         source: "/videos/WhatsApp%20Video%202026-11-07%20at%2021.25.25.mp4",
+        poster: "/video-posters/video-02.webp",
         label: "Video 02",
       },
       {
         source: "/videos/WhatsApp%20Video%202026-11-08%20at%2014.48.15.mp4",
+        poster: "/video-posters/video-03.webp",
         label: "Video 03",
       },
       {
         source: "/videos/blanket-after/blanket2.mp4",
+        poster: "/video-posters/video-04.webp",
         label: "Video 04",
       },
       {
         source: "/videos/WhatsApp%20Video%202026-11-10%20at%2009.50.29.mp4",
+        poster: "/video-posters/video-05.webp",
         label: "Video 05",
       },
       {
         source: "/videos/WhatsApp%20Video%202026-11-10%20at%2012.15.52.mp4",
+        poster: "/video-posters/video-06.webp",
         label: "Video 06",
       },
       {
         source: "/videos/WhatsApp%20Video%202026-11-11%20at%2015.41.40.mp4",
+        poster: "/video-posters/video-07.webp",
         label: "Video 07",
       },
       {
         source: "/videos/WhatsApp%20Video%202026-11-11%20at%2015.41.46.mp4",
+        poster: "/video-posters/video-08.webp",
         label: "Video 08",
       },
       {
         source: "/videos/WhatsApp%20Video%202026-11-14%20at%2018.01.54.mp4",
+        poster: "/video-posters/video-09.webp",
         label: "Video 09",
       },
       {
         source: "/videos/blanket-after/blanket3.mp4",
+        poster: "/video-posters/video-10.webp",
         label: "Video 10",
       },
       {
         source: "/videos/WhatsApp%20Video%202026-12-02%20at%2010.24.39.mp4",
+        poster: "/video-posters/video-11.webp",
         label: "Video 11",
       },
       {
         source: "/videos/WhatsApp%20Video%202026-12-02%20at%2010.25.13.mp4",
+        poster: "/video-posters/video-12.webp",
         label: "Video 12",
       },
       {
         source: "/videos/WhatsApp%20Video%202026-12-02%20at%2010.25.23.mp4",
+        poster: "/video-posters/video-13.webp",
         label: "Video 13",
       },
       {
         source: "/videos/WhatsApp%20Video%202026-12-02%20at%2010.25.52.mp4",
+        poster: "/video-posters/video-14.webp",
         label: "Video 14",
       },
       {
         source: "/videos/WhatsApp%20Video%202026-12-07%20at%2018.14.06.mp4",
+        poster: "/video-posters/video-15.webp",
         label: "Latest production video",
       },
     ],

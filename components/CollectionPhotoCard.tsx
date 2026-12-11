@@ -6,6 +6,11 @@ import PhotoLightbox, {
   type LightboxPhoto,
 } from "@/components/PhotoLightbox";
 
+type CoverState = {
+  currentIndex: number;
+  previousIndex: number | null;
+};
+
 export default function CollectionPhotoCard({
   photos,
   title,
@@ -15,14 +20,30 @@ export default function CollectionPhotoCard({
   title: string;
   index: string;
 }) {
-  const [coverIndex, setCoverIndex] = useState(0);
+  const [cover, setCover] = useState<CoverState>({
+    currentIndex: 0,
+    previousIndex: null,
+  });
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const [isHovered, setIsHovered] = useState(false);
   const [isFocused, setIsFocused] = useState(false);
+  const [isCardInView, setIsCardInView] = useState(true);
   const [isDocumentVisible, setIsDocumentVisible] = useState(true);
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const returnFocusRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const button = buttonRef.current;
+    if (!button || !("IntersectionObserver" in window)) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => setIsCardInView(entry.isIntersecting),
+      { rootMargin: "150px" },
+    );
+    observer.observe(button);
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -46,6 +67,7 @@ export default function CollectionPhotoCard({
       isHovered ||
       isFocused ||
       lightboxIndex !== null ||
+      !isCardInView ||
       !isDocumentVisible ||
       prefersReducedMotion ||
       photos.length < 2
@@ -54,11 +76,15 @@ export default function CollectionPhotoCard({
     }
 
     const timer = window.setInterval(() => {
-      setCoverIndex((currentIndex) => (currentIndex + 1) % photos.length);
+      setCover((current) => ({
+        previousIndex: current.currentIndex,
+        currentIndex: (current.currentIndex + 1) % photos.length,
+      }));
     }, 4000);
     return () => window.clearInterval(timer);
   }, [
     isDocumentVisible,
+    isCardInView,
     isFocused,
     isHovered,
     lightboxIndex,
@@ -67,6 +93,10 @@ export default function CollectionPhotoCard({
   ]);
 
   const closeLightbox = useCallback(() => setLightboxIndex(null), []);
+  const coverIndices =
+    cover.previousIndex === null
+      ? [cover.currentIndex]
+      : [cover.previousIndex, cover.currentIndex];
 
   return (
     <article className="category-card">
@@ -80,7 +110,7 @@ export default function CollectionPhotoCard({
         aria-haspopup="dialog"
         onClick={() => {
           returnFocusRef.current = buttonRef.current;
-          setLightboxIndex(coverIndex);
+          setLightboxIndex(cover.currentIndex);
         }}
         onPointerEnter={() => setIsHovered(true)}
         onPointerLeave={() => setIsHovered(false)}
@@ -90,18 +120,21 @@ export default function CollectionPhotoCard({
         <span className="category-title">{title}</span>
         <span className="category-image-wrap collection-image-wrap">
           <span className="collection-image-stack">
-            {photos.map((photo, photoIndex) => (
-              <Image
-                key={photo.src}
-                className={`category-image collection-cover-image${photoIndex === coverIndex ? " collection-cover-image-active" : ""}`}
-                src={photo.src}
-                alt={photoIndex === coverIndex ? photo.alt : ""}
-                aria-hidden={photoIndex !== coverIndex}
-                fill
-                sizes="(max-width: 700px) 92vw, (max-width: 1050px) 45vw, 30vw"
-                loading="lazy"
-              />
-            ))}
+            {coverIndices.map((photoIndex) => {
+              const photo = photos[photoIndex];
+              return (
+                <Image
+                  key={photo.src}
+                  className={`category-image collection-cover-image${photoIndex === cover.currentIndex ? " collection-cover-image-active" : ""}`}
+                  src={photo.src}
+                  alt={photoIndex === cover.currentIndex ? photo.alt : ""}
+                  aria-hidden={photoIndex !== cover.currentIndex}
+                  fill
+                  sizes="(max-width: 700px) 92vw, (max-width: 1050px) 45vw, 30vw"
+                  loading="lazy"
+                />
+              );
+            })}
           </span>
           <span className="category-index" aria-hidden="true">
             {index}
@@ -112,7 +145,7 @@ export default function CollectionPhotoCard({
               {photos.length === 1 ? "photo" : "photos"}
             </span>
             <span className="collection-card-counter">
-              {coverIndex + 1} / {photos.length}
+              {cover.currentIndex + 1} / {photos.length}
             </span>
           </span>
         </span>

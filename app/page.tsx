@@ -52,18 +52,6 @@ function getHomeStructuredData() {
   };
 }
 
-function getVideoPoster(source: string) {
-  const cleanSource = source.split(/[?#]/, 1)[0] ?? source;
-  const relativePath = cleanSource.startsWith("/media-optimized/")
-    ? cleanSource.slice("/media-optimized/".length)
-    : cleanSource.replace(/^\/+/, "");
-  const posterPath = relativePath
-    .replace(/\.(mp4|mov|webm|mkv)\.optimized\.mp4$/i, ".jpg")
-    .replace(/\.(mp4|mov|webm|mkv)$/i, ".jpg");
-
-  return `/media-optimized/posters/${posterPath}`;
-}
-
 function getVideoSource(source: string) {
   const decodedSource = decodeURIComponent(
     source.split(/[?#]/, 1)[0] ?? source,
@@ -166,7 +154,7 @@ export default function Home() {
               <VideoPlayer
                 className="production-video"
                 source={getVideoSource(siteContent.production.printing.source)}
-                poster={getVideoPoster(siteContent.production.printing.source)}
+                poster={siteContent.production.printing.poster}
                 label={siteContent.production.printing.description}
                 imageSizes="(max-width: 700px) 92vw, 17rem"
               />
@@ -348,7 +336,7 @@ export default function Home() {
                 <VideoPlayer
                   className="video-player"
                   source={getVideoSource(video.source)}
-                  poster={getVideoPoster(video.source)}
+                  poster={video.poster}
                   label={video.label}
                   imageSizes="(max-width: 700px) 92vw, (max-width: 1100px) 30vw, 28vw"
                 />

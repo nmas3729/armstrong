@@ -22,6 +22,7 @@ const excludedDirectories = new Set([
   ".turbo",
   ".vercel",
   ".cache",
+  "video-posters",
   "build",
   "coverage",
   "dist",

@@ -11,6 +11,8 @@ type VideoPlayerProps = {
   imageSizes: string;
 };
 
+const fallbackPoster = "/video-posters/fallback.svg";
+
 export default function VideoPlayer({
   className,
   source,
@@ -22,6 +24,7 @@ export default function VideoPlayer({
   const [hasStarted, setHasStarted] = useState(false);
   const [isBuffering, setIsBuffering] = useState(false);
   const [hasPlaybackError, setHasPlaybackError] = useState(false);
+  const [hasPosterError, setHasPosterError] = useState(false);
 
   function playVideo() {
     const video = videoRef.current;
@@ -44,11 +47,13 @@ export default function VideoPlayer({
     <div className={`video-player-shell ${className}`}>
       <Image
         className="video-player-poster"
-        src={poster}
+        src={hasPosterError ? fallbackPoster : poster}
         alt=""
         fill
         sizes={imageSizes}
         loading="lazy"
+        unoptimized
+        onError={() => setHasPosterError(true)}
       />
       <video
         ref={videoRef}
