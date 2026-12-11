@@ -5,12 +5,14 @@ import CollectionPhotoCard from "@/components/CollectionPhotoCard";
 import Navbar from "@/components/Navbar";
 import OwnerMessage from "@/components/OwnerMessage";
 import ProductionPhotos from "@/components/ProductionPhotos";
+import VideoPlayer from "@/components/VideoPlayer";
 import { siteContent } from "@/content/site";
 import {
   absoluteSiteUrl,
   createPageMetadata,
   serializeJsonLd,
 } from "@/lib/seo";
+import mediaManifest from "@/media-manifest.json";
 
 export const metadata: Metadata = {
   ...createPageMetadata({
@@ -60,6 +62,19 @@ function getVideoPoster(source: string) {
     .replace(/\.(mp4|mov|webm|mkv)$/i, ".jpg");
 
   return `/media-optimized/posters/${posterPath}`;
+}
+
+function getVideoSource(source: string) {
+  const decodedSource = decodeURIComponent(
+    source.split(/[?#]/, 1)[0] ?? source,
+  ).replace(/^\/+/, "");
+  const media = mediaManifest.files.find(
+    (file) => file.path === `public/${decodedSource}`,
+  );
+
+  return media?.outputPath
+    ? `/${media.outputPath.replace(/^public\//, "")}`
+    : source;
 }
 
 export default function Home() {
@@ -148,19 +163,13 @@ export default function Home() {
                   {siteContent.production.printing.description}
                 </p>
               </figcaption>
-              <video
+              <VideoPlayer
                 className="production-video"
-                controls
-                playsInline
-                preload="none"
+                source={getVideoSource(siteContent.production.printing.source)}
                 poster={getVideoPoster(siteContent.production.printing.source)}
-                aria-label={siteContent.production.printing.description}
-              >
-                <source
-                  src={siteContent.production.printing.source}
-                  type="video/mp4"
-                />
-              </video>
+                label={siteContent.production.printing.description}
+                imageSizes="(max-width: 700px) 92vw, 17rem"
+              />
             </figure>
           </div>
         </section>
@@ -336,16 +345,13 @@ export default function Home() {
           <div className="video-grid">
             {siteContent.videos.items.map((video) => (
               <figure className="video-card" key={video.source}>
-                <video
+                <VideoPlayer
                   className="video-player"
-                  controls
-                  playsInline
-                  preload="none"
+                  source={getVideoSource(video.source)}
                   poster={getVideoPoster(video.source)}
-                  aria-label={video.label}
-                >
-                  <source src={video.source} type="video/mp4" />
-                </video>
+                  label={video.label}
+                  imageSizes="(max-width: 700px) 92vw, (max-width: 1100px) 30vw, 28vw"
+                />
                 <figcaption className="video-caption">{video.label}</figcaption>
               </figure>
             ))}
